@@ -17,32 +17,32 @@
   {
     "game": "Albion Online",
     "status": "live",
-    "campaign": "Dragonfire 13 - #5/7",
-    "start": "2026-11-27T10:00:00Z",
-    "end": "2026-11-28T09:29:59.999Z",
+    "campaign": "Dragonfire 13 - #6/7",
+    "start": "2026-11-28T10:00:00Z",
+    "end": "2026-11-29T09:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-    "image": "/media/campaigns/images/60d69594-77ea-4061-ae2d-7a3634840636.png",
+    "image": "/media/campaigns/images/4e84aaa6-3ae3-4a07-9767-76bbd81993ec.png",
     "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
     "account_link": "https://albiononline.com/twitch",
-    "twitch_campaign_id": "60d69594-77ea-4061-ae2d-7a3634840636"
+    "twitch_campaign_id": "4e84aaa6-3ae3-4a07-9767-76bbd81993ec"
   },
   {
     "game": "Albion Online",
     "status": "live",
-    "campaign": "AOCP Flamescale 8 - #5/7",
-    "start": "2026-11-27T10:00:00Z",
-    "end": "2026-11-28T09:29:59.999Z",
+    "campaign": "AOCP Flamescale 8 - #6/7",
+    "start": "2026-11-28T10:00:00Z",
+    "end": "2026-11-29T09:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Earn exclusive rewards by watching officially partnered Albion Online livestreams!",
-    "image": "/media/campaigns/images/762cec8f-bb9b-455e-9dc8-ac29c6c8248c.png",
+    "image": "/media/campaigns/images/a0707e76-9f9f-4aa1-ab64-4cbfb4d47d54.png",
     "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
     "account_link": "https://albiononline.com/twitch",
-    "twitch_campaign_id": "762cec8f-bb9b-455e-9dc8-ac29c6c8248c"
+    "twitch_campaign_id": "a0707e76-9f9f-4aa1-ab64-4cbfb4d47d54"
   },
   {
     "game": "Apex Legends",
@@ -122,17 +122,17 @@
   {
     "game": "Black Desert",
     "status": "live",
-    "campaign": "2026 BDO Drops (Nov 27)",
-    "start": "2026-11-27T12:00:00Z",
-    "end": "2026-11-28T11:59:59.999Z",
+    "campaign": "2026 BDO Drops (Nov 28)",
+    "start": "2026-11-28T12:00:00Z",
+    "end": "2026-11-29T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=5878",
-    "image": "/media/campaigns/images/b50504ab-8e0f-4f78-b619-44c1767385c9.png",
+    "image": "/media/campaigns/images/9a262a68-3f85-47d6-8404-acbd681e3aec.png",
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=5878",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "b50504ab-8e0f-4f78-b619-44c1767385c9"
+    "twitch_campaign_id": "9a262a68-3f85-47d6-8404-acbd681e3aec"
   },
   {
     "game": "Black Desert",
@@ -300,6 +300,21 @@
     "twitch_campaign_id": "9211ec4c-39e8-4a21-a164-d8b4ac5b4286"
   },
   {
+    "game": "Coryphaeus Championships",
+    "status": "live",
+    "campaign": "November Drops",
+    "start": "2026-11-28T18:28:46Z",
+    "end": "2026-11-28T22:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Coryphaeus Fall Drops",
+    "image": "/media/campaigns/images/b628f3cd-0740-47d0-b43a-68396426e119.png",
+    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+    "twitch_campaign_id": "b628f3cd-0740-47d0-b43a-68396426e119"
+  },
+  {
     "game": "Crossout Remastered",
     "status": "live",
     "campaign": "Update Drops I",
@@ -328,6 +343,21 @@
     "url": "https://account.bhvr.com/twitch/dbd",
     "account_link": "https://account.bhvr.com/twitch/dbd",
     "twitch_campaign_id": "55b465d9-9e42-4720-a626-6abc6977eb24"
+  },
+  {
+    "game": "Delta Force",
+    "status": "live",
+    "campaign": "2026 DFI Day 2",
+    "start": "2026-11-28T09:00:00Z",
+    "end": "2026-11-28T20:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch the matches live on Twitch and earn Drops, including but not limited to Armament Vouchers, Gear Tickets, and Spray Paint, plus an exclusive Action item!",
+    "image": "/media/campaigns/images/0d47ed43-8a23-4003-9e71-27e4720bd9e9.png",
+    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "account_link": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "twitch_campaign_id": "0d47ed43-8a23-4003-9e71-27e4720bd9e9"
   },
   {
     "game": "Disney Dreamlight Valley",
@@ -375,21 +405,6 @@
     "twitch_campaign_id": "cb35d877-6cdc-469b-a540-a110082c829b"
   },
   {
-    "game": "EA Sports College Football 27",
-    "status": "live",
-    "campaign": "CFB Live",
-    "start": "2026-11-27T18:50:38Z",
-    "end": "2026-11-28T18:49:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch your favorite creators play College Football 27 and earn some Twitch Drops to power up your Ultimate Team!",
-    "image": "/media/campaigns/images/afe355c0-266a-4b31-baeb-9af7307ad9ad.png",
-    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-    "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-    "twitch_campaign_id": "afe355c0-266a-4b31-baeb-9af7307ad9ad"
-  },
-  {
     "game": "ELDEN RING",
     "status": "live",
     "campaign": "Warrior Jar Alexander",
@@ -403,21 +418,6 @@
     "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
     "account_link": "https://www.twitch.tv/",
     "twitch_campaign_id": "882ccb61-0d4c-4fe6-a5c5-3156e8a033ab"
-  },
-  {
-    "game": "Epic Seven",
-    "status": "live",
-    "campaign": "E7WC 2026 Grand Final",
-    "start": "2026-11-28T03:00:00Z",
-    "end": "2026-11-28T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "PROVE YOUR TURN!\nEpic Seven World Arena Championship 2026 featuring Heirs from around the world! \nWho will be crowned the ultimate champion of E7WC 2026?\nWe ask for your continued interest and support for the players competing in the E7WC 2026 Grand Final.",
-    "image": "/media/campaigns/images/00d47459-49c8-42e3-a291-accc1e46e613.png",
-    "url": "https://epic7.onstove.com/drops/twitch",
-    "account_link": "https://epic7.onstove.com/drops/twitch",
-    "twitch_campaign_id": "00d47459-49c8-42e3-a291-accc1e46e613"
   },
   {
     "game": "EVE Online",
@@ -602,6 +602,21 @@
   {
     "game": "Marvel Rivals",
     "status": "live",
+    "campaign": "2026 Grand Finals III",
+    "start": "2026-11-28T10:00:00Z",
+    "end": "2026-11-29T22:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch exciting Ignite Grand Finals with your favorite streamers and gain exclusive drop rewards!",
+    "image": "/media/campaigns/images/b7413a12-8a52-4803-8bb4-4570a43240df.png",
+    "url": "https://www.marvelrivals.com/twitchdrops/",
+    "account_link": "https://www.marvelrivals.com/twitchdrops/",
+    "twitch_campaign_id": "b7413a12-8a52-4803-8bb4-4570a43240df"
+  },
+  {
+    "game": "Marvel Rivals",
+    "status": "live",
     "campaign": "2026 Grand Finals II",
     "start": "2026-11-27T11:00:00Z",
     "end": "2026-11-29T22:59:59.999Z",
@@ -677,21 +692,6 @@
   {
     "game": "Mir Korabley",
     "status": "live",
-    "campaign": "Lestakorabli - 26.11 #5",
-    "start": "2026-11-27T15:00:00Z",
-    "end": "2026-12-04T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Смотрите трансляции на официальном канале Lestakorabli. За просмотр 60 минут вы получайте уникальный «Малый набор», где гарантированно лежит 1 корабельного премиум аккаунта, а также одна из наград:\n\n• 250 штурманских жетонов;\n• 1000 ед. золота;\n• Контейнер «Ремонтный»;\n• Линкор IX Sun Yat-Sen;\n• Крейсер VIII Mainz;\n• Эсминец VIII Kidd.\n\nЖмите «Отслеживать» и получайте награду!",
-    "image": "/media/campaigns/images/7983ae29-d924-4e60-a217-9b8d6bb8cc59.jpeg",
-    "url": "https://krbli.ru/3RW8D27",
-    "account_link": "https://lesta.ru/personal/?bind-external=twitch",
-    "twitch_campaign_id": "7983ae29-d924-4e60-a217-9b8d6bb8cc59"
-  },
-  {
-    "game": "Mir Korabley",
-    "status": "live",
     "campaign": "Обновление 26.11: Часть 5",
     "start": "2026-11-27T15:00:00Z",
     "end": "2026-12-04T14:59:59.999Z",
@@ -703,6 +703,21 @@
     "url": "https://krbli.ru/3RW8D27",
     "account_link": "https://lesta.ru/personal/?bind-external=twitch",
     "twitch_campaign_id": "118ae4b5-8266-40ea-b618-4a341b6b8de1"
+  },
+  {
+    "game": "Mir Korabley",
+    "status": "live",
+    "campaign": "Lestakorabli - 26.11 #5",
+    "start": "2026-11-27T15:00:00Z",
+    "end": "2026-12-04T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Смотрите трансляции на официальном канале Lestakorabli. За просмотр 60 минут вы получайте уникальный «Малый набор», где гарантированно лежит 1 корабельного премиум аккаунта, а также одна из наград:\n\n• 250 штурманских жетонов;\n• 1000 ед. золота;\n• Контейнер «Ремонтный»;\n• Линкор IX Sun Yat-Sen;\n• Крейсер VIII Mainz;\n• Эсминец VIII Kidd.\n\nЖмите «Отслеживать» и получайте награду!",
+    "image": "/media/campaigns/images/7983ae29-d924-4e60-a217-9b8d6bb8cc59.jpeg",
+    "url": "https://krbli.ru/3RW8D27",
+    "account_link": "https://lesta.ru/personal/?bind-external=twitch",
+    "twitch_campaign_id": "7983ae29-d924-4e60-a217-9b8d6bb8cc59"
   },
   {
     "game": "Mobile Dungeon",
@@ -887,17 +902,17 @@
   {
     "game": "Out of the Park Baseball 27",
     "status": "live",
-    "campaign": "Affiliate11/27/26",
-    "start": "2026-11-27T14:00:00Z",
-    "end": "2026-11-28T13:59:59.999Z",
+    "campaign": "Affiliate11/28/26",
+    "start": "2026-11-28T14:00:00Z",
+    "end": "2026-11-29T13:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
-    "image": "/media/campaigns/images/cbce5213-a46b-4602-a6c8-43ee02970870.png",
+    "image": "/media/campaigns/images/cadafd10-33b5-4f82-b98c-72f3a6f719eb.png",
     "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
     "account_link": "https://pt27.ootpdevelopments.com/twitch",
-    "twitch_campaign_id": "cbce5213-a46b-4602-a6c8-43ee02970870"
+    "twitch_campaign_id": "cadafd10-33b5-4f82-b98c-72f3a6f719eb"
   },
   {
     "game": "Out of the Park Baseball 27",
@@ -1007,6 +1022,21 @@
   {
     "game": "Predecessor",
     "status": "live",
+    "campaign": "🏆 PCC Winter",
+    "start": "2026-11-28T14:00:00Z",
+    "end": "2026-12-14T03:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "The PCC Winter series is finally here! Watch the best of the best go head-to-head and earn awesome esports rewards!",
+    "image": "/media/campaigns/images/cd323edf-39f1-48a7-9f47-85facc0257aa.png",
+    "url": "https://predecessorgame.com/twitch-drops",
+    "account_link": "https://predecessorgame.com/link-accounts",
+    "twitch_campaign_id": "cd323edf-39f1-48a7-9f47-85facc0257aa"
+  },
+  {
+    "game": "Predecessor",
+    "status": "live",
     "campaign": "❄️ Frostbite Drops",
     "start": "2026-11-03T16:00:00Z",
     "end": "2026-11-30T23:29:59.999Z",
@@ -1067,32 +1097,32 @@
   {
     "game": "Rise Online",
     "status": "live",
-    "campaign": "Mobile Drop 232",
-    "start": "2026-11-27T17:59:00Z",
-    "end": "2026-11-28T17:56:59.999Z",
+    "campaign": "Mobile Drop 233",
+    "start": "2026-11-28T17:59:00Z",
+    "end": "2026-11-29T17:56:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "/media/campaigns/images/ac0193d6-d636-46fa-a024-0f2111a9b049.png",
+    "image": "/media/campaigns/images/40ecb47c-87b7-40d5-927d-cc100fd8fb49.png",
     "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
     "account_link": "https://mobile.riseonlineworld.com/usercp?do=twitch",
-    "twitch_campaign_id": "ac0193d6-d636-46fa-a024-0f2111a9b049"
+    "twitch_campaign_id": "40ecb47c-87b7-40d5-927d-cc100fd8fb49"
   },
   {
     "game": "Rise Online",
     "status": "live",
-    "campaign": "ROW Drop 661",
-    "start": "2026-11-27T17:59:00Z",
-    "end": "2026-11-28T17:56:59.999Z",
+    "campaign": "ROW Drop 662",
+    "start": "2026-11-28T17:59:00Z",
+    "end": "2026-11-29T17:56:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "/media/campaigns/images/77ef4897-1e0c-404b-b051-4b3093af545c.jpeg",
+    "image": "/media/campaigns/images/d52cd8e7-3c00-4595-a863-2b35f35a3887.png",
     "url": "https://www.riseonlineworld.com/usercp?do=twitch",
     "account_link": "https://www.riseonlineworld.com/usercp?do=twitch",
-    "twitch_campaign_id": "77ef4897-1e0c-404b-b051-4b3093af545c"
+    "twitch_campaign_id": "d52cd8e7-3c00-4595-a863-2b35f35a3887"
   },
   {
     "game": "Rush Royale",
@@ -1112,21 +1142,6 @@
   {
     "game": "Shakes and Fidget",
     "status": "live",
-    "campaign": "S&F Droplets",
-    "start": "2026-11-27T15:00:00Z",
-    "end": "2026-12-03T22:58:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Droplets are additional drops to our main drop campaigns.",
-    "image": "/media/campaigns/images/ce06f9d9-50bf-4155-9b18-2c69410cab77.png",
-    "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
-    "account_link": "https://sfgame.net/",
-    "twitch_campaign_id": "ce06f9d9-50bf-4155-9b18-2c69410cab77"
-  },
-  {
-    "game": "Shakes and Fidget",
-    "status": "live",
     "campaign": "Hellevator Drops 4/4",
     "start": "2026-11-27T15:00:00Z",
     "end": "2026-11-29T22:58:59.999Z",
@@ -1138,6 +1153,21 @@
     "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
     "account_link": "https://sfgame.net/",
     "twitch_campaign_id": "9742fa7e-64aa-4416-af28-388938173451"
+  },
+  {
+    "game": "Shakes and Fidget",
+    "status": "live",
+    "campaign": "S&F Droplets",
+    "start": "2026-11-27T15:00:00Z",
+    "end": "2026-12-03T22:58:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Droplets are additional drops to our main drop campaigns.",
+    "image": "/media/campaigns/images/ce06f9d9-50bf-4155-9b18-2c69410cab77.png",
+    "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
+    "account_link": "https://sfgame.net/",
+    "twitch_campaign_id": "ce06f9d9-50bf-4155-9b18-2c69410cab77"
   },
   {
     "game": "Shakes and Fidget",
@@ -1172,17 +1202,17 @@
   {
     "game": "SMITE 2",
     "status": "live",
-    "campaign": "Nov Week 4! Nike!",
-    "start": "2026-11-21T11:00:00Z",
-    "end": "2026-11-28T10:57:59.999Z",
+    "campaign": "Nov Week 5! Nike!",
+    "start": "2026-11-28T11:00:00Z",
+    "end": "2026-12-05T10:57:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Viewers will receive 50 Wandering Market Coins for each two hours spent viewing participating streams. Watch to earn 7 drops for a total of 350 Wandering Market Coins for the week!",
-    "image": "/media/campaigns/images/9066abdc-9a40-4966-addb-2a233ee206d7.png",
+    "image": "/media/campaigns/images/51811220-b253-450e-b50b-4ee25cc8eb8b.png",
     "url": "https://www.smite2.com/news/closed-alpha-twitch-drops/",
     "account_link": "https://link.smite2.com/",
-    "twitch_campaign_id": "9066abdc-9a40-4966-addb-2a233ee206d7"
+    "twitch_campaign_id": "51811220-b253-450e-b50b-4ee25cc8eb8b"
   },
   {
     "game": "Sonic Rumble Party",
@@ -1228,6 +1258,21 @@
     "url": "https://stonestorm.gg/twitch/connect",
     "account_link": "https://stonestorm.gg/twitch/connect",
     "twitch_campaign_id": "fdb70e84-6ca1-4518-b51c-b4ea0a9d1e72"
+  },
+  {
+    "game": "Subnautica 2",
+    "status": "live",
+    "campaign": "Subnautica 2 Tar Trek",
+    "start": "2026-11-28T16:00:00Z",
+    "end": "2026-12-12T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
+    "image": "/media/campaigns/images/73a2d6a2-115f-4a0b-9a6a-979557dcc89e.png",
+    "url": "https://unknownworlds.com/en/news/subnautica-2-twitch-drops-guide",
+    "account_link": "https://drops.getrekt.stream/api/redeem/3fe8327d-06e3-4a28-8fd5-53422459108a/767ede95-f41e-4373-93e1-3eaa39c30e50/linking?redirect_url=https://unknownworlds.com/en/news/subnautica-2-twitch-drops-guide",
+    "twitch_campaign_id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e"
   },
   {
     "game": "THE FINALS",
@@ -1410,21 +1455,6 @@
     "twitch_campaign_id": "f331bcac-6678-481f-b20c-e07862c2efba"
   },
   {
-    "game": "World of Tanks Console",
-    "status": "live",
-    "campaign": "Winters Coming #1",
-    "start": "2026-11-27T10:30:00Z",
-    "end": "2026-11-28T13:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Winters coming, Commanders, grab a hot cocoa and find out whats in store",
-    "image": "/media/campaigns/images/bf1be33c-adae-4ae2-8cf2-723d7f43f4ea.png",
-    "url": "https://modernarmor.worldoftanks.com/en/cms/notes/twitch-drops/",
-    "account_link": "https://modernarmor.worldoftanks.com/accounts/management/",
-    "twitch_campaign_id": "bf1be33c-adae-4ae2-8cf2-723d7f43f4ea"
-  },
-  {
     "game": "World of Tanks: HEAT",
     "status": "live",
     "campaign": "HEAT Season 2 - Week 13",
@@ -1502,62 +1532,47 @@
   {
     "game": "Albion Online",
     "status": "upcoming",
-    "campaign": "Dragonfire 13 - #6/7",
-    "start": "2026-11-28T10:00:00Z",
-    "end": "2026-11-29T09:29:59.999Z",
+    "campaign": "Dragonfire 13 - #7/7",
+    "start": "2026-11-29T10:00:00Z",
+    "end": "2026-11-30T09:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-    "image": "/media/campaigns/images/4e84aaa6-3ae3-4a07-9767-76bbd81993ec.png",
+    "image": "/media/campaigns/images/2487b239-73ff-4fdf-a1fe-b4afae50cd66.png",
     "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
     "account_link": "",
-    "twitch_campaign_id": "4e84aaa6-3ae3-4a07-9767-76bbd81993ec"
+    "twitch_campaign_id": "2487b239-73ff-4fdf-a1fe-b4afae50cd66"
   },
   {
     "game": "Black Desert",
     "status": "upcoming",
-    "campaign": "2026 BDO Drops (Nov 28)",
-    "start": "2026-11-28T12:00:00Z",
-    "end": "2026-11-29T11:59:59.999Z",
+    "campaign": "2026 BDO Drops (Nov 29)",
+    "start": "2026-11-29T12:00:00Z",
+    "end": "2026-11-30T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=5878",
-    "image": "/media/campaigns/images/9a262a68-3f85-47d6-8404-acbd681e3aec.png",
+    "image": "/media/campaigns/images/723f06fc-c5ca-4f36-9451-5cdbc7445063.png",
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=5878",
     "account_link": "",
-    "twitch_campaign_id": "9a262a68-3f85-47d6-8404-acbd681e3aec"
+    "twitch_campaign_id": "723f06fc-c5ca-4f36-9451-5cdbc7445063"
   },
   {
-    "game": "Rise Online",
+    "game": "Delta Force",
     "status": "upcoming",
-    "campaign": "Mobile Drop 233",
-    "start": "2026-11-28T17:59:00Z",
-    "end": "2026-11-29T17:56:59.999Z",
+    "campaign": "2026 DFI Finals Sub",
+    "start": "2026-11-29T12:00:00Z",
+    "end": "2026-12-03T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "/media/campaigns/images/40ecb47c-87b7-40d5-927d-cc100fd8fb49.png",
-    "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+    "description": "Join the streamer subscription program and earn high-value rewards.",
+    "image": "/media/campaigns/images/f444d3b3-4031-4e2a-b613-7e832dc7e7f5.png",
+    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
     "account_link": "",
-    "twitch_campaign_id": "40ecb47c-87b7-40d5-927d-cc100fd8fb49"
-  },
-  {
-    "game": "SMITE 2",
-    "status": "upcoming",
-    "campaign": "Nov Week 5! Nike!",
-    "start": "2026-11-28T11:00:00Z",
-    "end": "2026-12-05T10:57:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Viewers will receive 50 Wandering Market Coins for each two hours spent viewing participating streams. Watch to earn 7 drops for a total of 350 Wandering Market Coins for the week!",
-    "image": "/media/campaigns/images/51811220-b253-450e-b50b-4ee25cc8eb8b.png",
-    "url": "https://www.smite2.com/news/closed-alpha-twitch-drops/",
-    "account_link": "",
-    "twitch_campaign_id": "51811220-b253-450e-b50b-4ee25cc8eb8b"
+    "twitch_campaign_id": "f444d3b3-4031-4e2a-b613-7e832dc7e7f5"
   },
   {
     "game": "WAKFU",
