@@ -60,21 +60,6 @@
     "twitch_campaign_id": "4eeaa002-6d1c-4a43-a195-a1b3de88b3c4"
   },
   {
-    "game": "Arena Breakout: Infinite",
-    "status": "live",
-    "campaign": "ABIS Thanksgiving Drops",
-    "start": "2026-11-27T08:00:00Z",
-    "end": "2026-11-29T03:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "ABIS Thanksgiving Event is now live! To celebrate, we’re bringing a limited-time Drops event featuring 1 Premium Quick Kit and the ABIS Exclusive Sticker. Drops are only available on the official ArenaBreakoutInfinite stream! Watch ABIS event to unlock these rewards! Please link your Level Infinite Pass account and Twitch Account on the event page, and claim your Drops rewards in time.",
-    "image": "/media/campaigns/images/99f30ca1-57f8-49b3-a232-dc32b1a7a150.png",
-    "url": "https://www.arenabreakoutinfinite.com/twitchdrops",
-    "account_link": "https://www.arenabreakoutinfinite.com/twitchdrops",
-    "twitch_campaign_id": "99f30ca1-57f8-49b3-a232-dc32b1a7a150"
-  },
-  {
     "game": "Arkheron",
     "status": "live",
     "campaign": "Arkheron Early Access",
@@ -300,21 +285,6 @@
     "twitch_campaign_id": "9211ec4c-39e8-4a21-a164-d8b4ac5b4286"
   },
   {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "November Drops",
-    "start": "2026-11-28T18:28:46Z",
-    "end": "2026-11-28T22:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Fall Drops",
-    "image": "/media/campaigns/images/b628f3cd-0740-47d0-b43a-68396426e119.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "b628f3cd-0740-47d0-b43a-68396426e119"
-  },
-  {
     "game": "Crossout Remastered",
     "status": "live",
     "campaign": "Update Drops I",
@@ -343,21 +313,6 @@
     "url": "https://account.bhvr.com/twitch/dbd",
     "account_link": "https://account.bhvr.com/twitch/dbd",
     "twitch_campaign_id": "55b465d9-9e42-4720-a626-6abc6977eb24"
-  },
-  {
-    "game": "Delta Force",
-    "status": "live",
-    "campaign": "2026 DFI Day 2",
-    "start": "2026-11-28T09:00:00Z",
-    "end": "2026-11-28T20:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch the matches live on Twitch and earn Drops, including but not limited to Armament Vouchers, Gear Tickets, and Spray Paint, plus an exclusive Action item!",
-    "image": "/media/campaigns/images/0d47ed43-8a23-4003-9e71-27e4720bd9e9.png",
-    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-    "account_link": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-    "twitch_campaign_id": "0d47ed43-8a23-4003-9e71-27e4720bd9e9"
   },
   {
     "game": "Disney Dreamlight Valley",
@@ -692,21 +647,6 @@
   {
     "game": "Mir Korabley",
     "status": "live",
-    "campaign": "Обновление 26.11: Часть 5",
-    "start": "2026-11-27T15:00:00Z",
-    "end": "2026-12-04T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "• Смотрите прямые трансляции в категории Mir korabley и получайте боевые задачи прямо в игре. • Подробности на портале «Мир кораблей».",
-    "image": "/media/campaigns/images/118ae4b5-8266-40ea-b618-4a341b6b8de1.jpeg",
-    "url": "https://krbli.ru/3RW8D27",
-    "account_link": "https://lesta.ru/personal/?bind-external=twitch",
-    "twitch_campaign_id": "118ae4b5-8266-40ea-b618-4a341b6b8de1"
-  },
-  {
-    "game": "Mir Korabley",
-    "status": "live",
     "campaign": "Lestakorabli - 26.11 #5",
     "start": "2026-11-27T15:00:00Z",
     "end": "2026-12-04T14:59:59.999Z",
@@ -718,6 +658,21 @@
     "url": "https://krbli.ru/3RW8D27",
     "account_link": "https://lesta.ru/personal/?bind-external=twitch",
     "twitch_campaign_id": "7983ae29-d924-4e60-a217-9b8d6bb8cc59"
+  },
+  {
+    "game": "Mir Korabley",
+    "status": "live",
+    "campaign": "Обновление 26.11: Часть 5",
+    "start": "2026-11-27T15:00:00Z",
+    "end": "2026-12-04T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "• Смотрите прямые трансляции в категории Mir korabley и получайте боевые задачи прямо в игре. • Подробности на портале «Мир кораблей».",
+    "image": "/media/campaigns/images/118ae4b5-8266-40ea-b618-4a341b6b8de1.jpeg",
+    "url": "https://krbli.ru/3RW8D27",
+    "account_link": "https://lesta.ru/personal/?bind-external=twitch",
+    "twitch_campaign_id": "118ae4b5-8266-40ea-b618-4a341b6b8de1"
   },
   {
     "game": "Mobile Dungeon",
@@ -1308,16 +1263,16 @@
     "game": "The Quinfall",
     "status": "live",
     "campaign": "November Drops",
-    "start": "2026-11-28T00:00:00Z",
-    "end": "2026-11-28T23:59:59.999Z",
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "/media/campaigns/images/6373bbd8-d08b-4d72-8d2a-a5858d5bfa51.png",
+    "image": "/media/campaigns/images/5f9b0d1a-ce7c-4fdf-89c4-1eef0e3fc4e4.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "6373bbd8-d08b-4d72-8d2a-a5858d5bfa51"
+    "twitch_campaign_id": "5f9b0d1a-ce7c-4fdf-89c4-1eef0e3fc4e4"
   },
   {
     "game": "Tom Clancy's The Division 2",
@@ -1352,17 +1307,17 @@
   {
     "game": "WAKFU",
     "status": "live",
-    "campaign": "Viewer Box 1.94 - D3",
-    "start": "2026-11-27T23:00:00Z",
-    "end": "2026-11-28T22:59:59.999Z",
+    "campaign": "Viewer Box 1.94 - D4",
+    "start": "2026-11-28T23:00:00Z",
+    "end": "2026-11-29T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
-    "image": "/media/campaigns/images/ec6c5d88-fe26-4f05-8a13-3ee630a5f3fd.png",
+    "image": "/media/campaigns/images/ee69070e-6e0e-4eb5-b2e9-1b7977a21ed2.png",
     "url": "https://account.ankama.com/fr/twitch",
     "account_link": "https://account.ankama.com/fr/twitch",
-    "twitch_campaign_id": "ec6c5d88-fe26-4f05-8a13-3ee630a5f3fd"
+    "twitch_campaign_id": "ee69070e-6e0e-4eb5-b2e9-1b7977a21ed2"
   },
   {
     "game": "WAKFU",
@@ -1575,18 +1530,63 @@
     "twitch_campaign_id": "f444d3b3-4031-4e2a-b613-7e832dc7e7f5"
   },
   {
+    "game": "Mobile Dungeon",
+    "status": "upcoming",
+    "campaign": "MD Drops Set 1",
+    "start": "2026-11-30T00:00:00Z",
+    "end": "2026-12-06T21:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch the official Mobile Dungeon stream on Twitch to obtain unique Drops.",
+    "image": "/media/campaigns/images/f5508df4-0a68-4949-9ea1-c8d5cd18bd12.png",
+    "url": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
+    "account_link": "",
+    "twitch_campaign_id": "f5508df4-0a68-4949-9ea1-c8d5cd18bd12"
+  },
+  {
+    "game": "Modern Warships",
+    "status": "upcoming",
+    "campaign": "Weekly Supply Drops #44",
+    "start": "2026-11-30T00:00:00Z",
+    "end": "2026-12-06T23:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "MW Weekly Supply Drops — watch Modern Warships streams and earn weekly useful bonuses with no long watch-time marathons.",
+    "image": "/media/campaigns/images/df64b5df-3b87-44ef-a962-0e159a43673e.png",
+    "url": "https://artstorm.com/news/weekly-supply-drops-on-twitch",
+    "account_link": "",
+    "twitch_campaign_id": "df64b5df-3b87-44ef-a962-0e159a43673e"
+  },
+  {
+    "game": "Rise Online",
+    "status": "upcoming",
+    "campaign": "Mobile Drop 234",
+    "start": "2026-11-29T17:59:00Z",
+    "end": "2026-11-30T17:56:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+    "image": "/media/campaigns/images/e065d5cc-d914-4d35-84d5-355940939267.png",
+    "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+    "account_link": "",
+    "twitch_campaign_id": "e065d5cc-d914-4d35-84d5-355940939267"
+  },
+  {
     "game": "WAKFU",
     "status": "upcoming",
-    "campaign": "Viewer Box 1.94 - D4",
-    "start": "2026-11-28T23:00:00Z",
-    "end": "2026-11-29T22:59:59.999Z",
+    "campaign": "Viewer Box 1.94 - D5",
+    "start": "2026-11-29T23:00:00Z",
+    "end": "2026-11-30T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
-    "image": "/media/campaigns/images/ee69070e-6e0e-4eb5-b2e9-1b7977a21ed2.png",
+    "image": "/media/campaigns/images/fe8f58fc-5124-4c93-9f5e-4bca3580a439.png",
     "url": "https://account.ankama.com/fr/twitch",
     "account_link": "",
-    "twitch_campaign_id": "ee69070e-6e0e-4eb5-b2e9-1b7977a21ed2"
+    "twitch_campaign_id": "fe8f58fc-5124-4c93-9f5e-4bca3580a439"
   }
 ]
