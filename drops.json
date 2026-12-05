@@ -62,21 +62,6 @@
   {
     "game": "Arena Breakout: Infinite",
     "status": "live",
-    "campaign": "S8 CLOSED BETA DROPS",
-    "start": "2026-12-04T02:00:00Z",
-    "end": "2026-12-30T01:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "ABI S8 Closed Beta Test is now live! To celebrate this Beta Test and MoreFun Studios Group’s 16th Anniversary, we’re bringing this exclusive Twitch Drops event featuring the MoreFun 16th Anniversary Jacket. Happy New Year! Thank you for staying with Arena Breakout: Infinite. Please link your Level Infinite Pass account and Twitch Account on the event page (https://www.arenabreakoutinfinite.com/twitchdrops ), and claim your Drops rewards in time.",
-    "image": "/media/campaigns/images/5641536f-9fbe-4d11-83c8-856a6e76ff7f.png",
-    "url": "https://www.arenabreakoutinfinite.com/twitchdrops",
-    "account_link": "https://www.arenabreakoutinfinite.com/twitchdrops",
-    "twitch_campaign_id": "5641536f-9fbe-4d11-83c8-856a6e76ff7f"
-  },
-  {
-    "game": "Arena Breakout: Infinite",
-    "status": "live",
     "campaign": "ABI PARTNER SUB DROPS",
     "start": "2026-12-04T02:00:00Z",
     "end": "2026-12-30T01:59:59.999Z",
@@ -88,6 +73,21 @@
     "url": "https://www.arenabreakoutinfinite.com/twitchdrops",
     "account_link": "https://www.arenabreakoutinfinite.com/twitchdrops",
     "twitch_campaign_id": "e20d9b80-f7fe-48b4-9c82-05fff769888c"
+  },
+  {
+    "game": "Arena Breakout: Infinite",
+    "status": "live",
+    "campaign": "S8 CLOSED BETA DROPS",
+    "start": "2026-12-04T02:00:00Z",
+    "end": "2026-12-30T01:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "ABI S8 Closed Beta Test is now live! To celebrate this Beta Test and MoreFun Studios Group’s 16th Anniversary, we’re bringing this exclusive Twitch Drops event featuring the MoreFun 16th Anniversary Jacket. Happy New Year! Thank you for staying with Arena Breakout: Infinite. Please link your Level Infinite Pass account and Twitch Account on the event page (https://www.arenabreakoutinfinite.com/twitchdrops ), and claim your Drops rewards in time.",
+    "image": "/media/campaigns/images/5641536f-9fbe-4d11-83c8-856a6e76ff7f.png",
+    "url": "https://www.arenabreakoutinfinite.com/twitchdrops",
+    "account_link": "https://www.arenabreakoutinfinite.com/twitchdrops",
+    "twitch_campaign_id": "5641536f-9fbe-4d11-83c8-856a6e76ff7f"
   },
   {
     "game": "Arkheron",
@@ -285,21 +285,6 @@
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
   },
   {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-04T19:30:00Z",
-    "end": "2026-12-04T23:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "/media/campaigns/images/66b2c3e5-da83-46a1-b5a7-ed4eb2b1e3fc.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "66b2c3e5-da83-46a1-b5a7-ed4eb2b1e3fc"
-  },
-  {
     "game": "Dead by Daylight",
     "status": "live",
     "campaign": "DbD: Terrifier",
@@ -452,17 +437,17 @@
   {
     "game": "Embers of the Uncrowned",
     "status": "live",
-    "campaign": "EOTU Global Test Day1",
-    "start": "2026-12-04T12:00:00Z",
-    "end": "2026-12-04T22:59:59.999Z",
+    "campaign": "EOTU Global Test Day2",
+    "start": "2026-12-04T23:00:00Z",
+    "end": "2026-12-05T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-    "image": "/media/campaigns/images/0215f3a9-122b-460c-b0f5-a1310cbb61b5.png",
+    "image": "/media/campaigns/images/b0d54606-f4d1-4af4-b6c6-bd2486bcebff.png",
     "url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
     "account_link": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-    "twitch_campaign_id": "0215f3a9-122b-460c-b0f5-a1310cbb61b5"
+    "twitch_campaign_id": "b0d54606-f4d1-4af4-b6c6-bd2486bcebff"
   },
   {
     "game": "EVE Online",
@@ -707,17 +692,17 @@
   {
     "game": "Madden NFL 27",
     "status": "live",
-    "campaign": "Madden 27 Zero Chill 12/4",
-    "start": "2026-12-04T05:00:00Z",
-    "end": "2026-12-05T04:59:59.999Z",
+    "campaign": "Madden 27 Zero Chill 12/5",
+    "start": "2026-12-05T05:00:00Z",
+    "end": "2026-12-06T04:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/4df7ec5a-4f6a-49ec-8f4a-b72618b17b56.png",
+    "image": "/media/campaigns/images/c9a5f348-057c-4970-bda5-0bfeb6d53724.png",
     "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
     "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-    "twitch_campaign_id": "4df7ec5a-4f6a-49ec-8f4a-b72618b17b56"
+    "twitch_campaign_id": "c9a5f348-057c-4970-bda5-0bfeb6d53724"
   },
   {
     "game": "Mahjong Soul",
@@ -733,6 +718,21 @@
     "url": "https://mjsoul.yo-star.com/twitch-drops",
     "account_link": "https://mjsoul.yo-star.com/twitch-drops",
     "twitch_campaign_id": "60db69f2-75b5-45c6-8edd-28721d8a038e"
+  },
+  {
+    "game": "Marble Racing Manager",
+    "status": "live",
+    "campaign": "MRM Streamer Wars Round 5",
+    "start": "2026-12-04T12:00:00Z",
+    "end": "2026-12-10T11:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Think you can spot the winner before the first turn? Pick a marble and cheer it on in a participating Marble Racing Manager stream on Twitch. Even if your pick rolls in last, your watch time still counts toward free loot. When your Drop unlocks, claim it on Twitch, link that Twitch account to Marble Manager, and collect your reward under Account → Drops.",
+    "image": "/media/campaigns/images/8c296bbf-0a33-4368-bdfe-2f3fbb5654b8.png",
+    "url": "https://marblemanager.fun/drops",
+    "account_link": "https://marblemanager.fun/drops",
+    "twitch_campaign_id": "8c296bbf-0a33-4368-bdfe-2f3fbb5654b8"
   },
   {
     "game": "Marbles on Stream",
@@ -902,6 +902,21 @@
   {
     "game": "Modern Warships",
     "status": "live",
+    "campaign": "GlobalMasters'26 PlayOffs",
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-06T23:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Get ready for a new Twitch Drops campaign dedicated to the Global Masters 2026 PlayOffs!",
+    "image": "/media/campaigns/images/d000fd38-45c4-4d75-abae-bd6041005c37.png",
+    "url": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
+    "account_link": "https://artstorm.com/cabinet/connect-twitch",
+    "twitch_campaign_id": "d000fd38-45c4-4d75-abae-bd6041005c37"
+  },
+  {
+    "game": "Modern Warships",
+    "status": "live",
     "campaign": "Weekly Supply Drops #44",
     "start": "2026-11-30T00:00:00Z",
     "end": "2026-12-06T23:29:59.999Z",
@@ -992,6 +1007,21 @@
   {
     "game": "Out of the Park Baseball 27",
     "status": "live",
+    "campaign": "Official 30a",
+    "start": "2026-12-04T14:00:00Z",
+    "end": "2026-12-07T13:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
+    "image": "/media/campaigns/images/ea47faea-d976-4f41-854a-9a0b0ba44050.png",
+    "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
+    "account_link": "https://pt27.ootpdevelopments.com/twitch",
+    "twitch_campaign_id": "ea47faea-d976-4f41-854a-9a0b0ba44050"
+  },
+  {
+    "game": "Out of the Park Baseball 27",
+    "status": "live",
     "campaign": "Affiliate12/4/26",
     "start": "2026-12-04T14:00:00Z",
     "end": "2026-12-05T13:59:59.999Z",
@@ -1037,17 +1067,17 @@
   {
     "game": "Overwatch",
     "status": "live",
-    "campaign": "World Finals Day 3",
-    "start": "2026-12-04T03:30:00Z",
-    "end": "2026-12-05T03:29:59.999Z",
+    "campaign": "World Finals Day 4",
+    "start": "2026-12-05T03:30:00Z",
+    "end": "2026-12-06T03:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Celebrate day 3 of the OWCS World Finals with special viewer rewards! Watch 30 minutes to get 200 Cheer, 1 hour to get the OWCS World Finals Guangzhou 2026 Day Icon, 1 1/2 hours to get 100 Competitive Points, 2 hours to get the OWCS Home Junker Queen Skin, 3 hours to get the OWCS Away Junker Queen Skin, 4 hours to get the OWCS World Finals Guangzhou 2026 Day Name Card, and 5 hours to get an Esports Loot Box.",
-    "image": "/media/campaigns/images/75440325-d531-4e07-a75e-c8852396ef6c.png",
+    "description": "Celebrate day 4 of the OWCS World Finals with special viewer rewards! Watch 30 minutes to get 200 Cheer, 1 hour to get the OWCS World Finals Guangzhou 2026 Sunset Icon, 1 1/2 hours to get 100 Competitive Points, 2 hours to get the OWCS Home Shion Skin, 2 1/2 hours to get the OWCS Away Shion Skin, 3 hours to get an Esports Loot Box, 3 1/2 hours to get the Bao Zai Fan Spray, 4 hours to get an Esports Loot Box, 4 1/2 hours to get the OWCS World Finals Guangzhou 2026 Sunset Name Card, and 5 hours to get an Esports Loot Box.",
+    "image": "/media/campaigns/images/694ea622-d01a-4fce-9a03-527662299f6d.png",
     "url": "https://esports.overwatch.com/en-us/rewards",
     "account_link": "https://account.battle.net/connections",
-    "twitch_campaign_id": "75440325-d531-4e07-a75e-c8852396ef6c"
+    "twitch_campaign_id": "694ea622-d01a-4fce-9a03-527662299f6d"
   },
   {
     "game": "Overwatch",
@@ -1425,6 +1455,21 @@
     "twitch_campaign_id": "5fa9496e-38d4-48be-a88f-2496720f808b"
   },
   {
+    "game": "Street Fighter 6",
+    "status": "live",
+    "campaign": "Mega Man",
+    "start": "2026-12-04T08:00:00Z",
+    "end": "2026-12-19T07:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+    "image": "/media/campaigns/images/4bec7bbe-d891-4fc2-b1e2-eb37ccb92e9a.png",
+    "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
+    "account_link": "https://www.twitch.tv/",
+    "twitch_campaign_id": "4bec7bbe-d891-4fc2-b1e2-eb37ccb92e9a"
+  },
+  {
     "game": "Subnautica 2",
     "status": "live",
     "campaign": "Subnautica 2 Tar Trek",
@@ -1458,16 +1503,16 @@
     "game": "The Quinfall",
     "status": "live",
     "campaign": "November Drops",
-    "start": "2026-12-04T00:00:00Z",
-    "end": "2026-12-04T23:59:59.999Z",
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "/media/campaigns/images/3bae9c70-f09c-4303-825a-f088653d7fd3.png",
+    "image": "/media/campaigns/images/d07d8d09-4ec8-4571-8676-762eaad5950a.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "3bae9c70-f09c-4303-825a-f088653d7fd3"
+    "twitch_campaign_id": "d07d8d09-4ec8-4571-8676-762eaad5950a"
   },
   {
     "game": "The Witcher 3: Wild Hunt Remastered",
@@ -1502,21 +1547,6 @@
   {
     "game": "Two Point Museum",
     "status": "live",
-    "campaign": "Museum Stocking Fillers",
-    "start": "2026-12-01T15:00:00Z",
-    "end": "2026-12-29T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "We’re excited to bring a stocking full of goodies to Twitch Drops for Two Point Museum. Channels streaming the game can now opt in, meaning you, lovely viewers, can earn free stuff whilst watching gameplay. Drops are available for all players to earn, on both PC & console.",
-    "image": "/media/campaigns/images/9a37d5b3-abd1-4e78-acb4-359b53d18b1e.png",
-    "url": "https://community.twopointcounty.com/two-point-studios/two-point-museum/blogs/132",
-    "account_link": "https://account.community.twopointcounty.com/account/link-account",
-    "twitch_campaign_id": "9a37d5b3-abd1-4e78-acb4-359b53d18b1e"
-  },
-  {
-    "game": "Two Point Museum",
-    "status": "live",
     "campaign": "TPM - Winter Drops Fest",
     "start": "2026-12-01T15:00:00Z",
     "end": "2026-12-29T14:58:59.999Z",
@@ -1528,6 +1558,21 @@
     "url": "https://www.twitch.tv/drops/campaigns",
     "account_link": "https://www.twitch.tv",
     "twitch_campaign_id": "6f59c27d-9c95-42fc-822a-b922c57f451a"
+  },
+  {
+    "game": "Two Point Museum",
+    "status": "live",
+    "campaign": "Museum Stocking Fillers",
+    "start": "2026-12-01T15:00:00Z",
+    "end": "2026-12-29T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "We’re excited to bring a stocking full of goodies to Twitch Drops for Two Point Museum. Channels streaming the game can now opt in, meaning you, lovely viewers, can earn free stuff whilst watching gameplay. Drops are available for all players to earn, on both PC & console.",
+    "image": "/media/campaigns/images/9a37d5b3-abd1-4e78-acb4-359b53d18b1e.png",
+    "url": "https://community.twopointcounty.com/two-point-studios/two-point-museum/blogs/132",
+    "account_link": "https://account.community.twopointcounty.com/account/link-account",
+    "twitch_campaign_id": "9a37d5b3-abd1-4e78-acb4-359b53d18b1e"
   },
   {
     "game": "UFL",
@@ -1577,17 +1622,17 @@
   {
     "game": "WAKFU",
     "status": "live",
-    "campaign": "Viewer Box 1.94 - D9",
-    "start": "2026-12-03T23:00:00Z",
-    "end": "2026-12-04T22:59:59.999Z",
+    "campaign": "Viewer Box 1.94 - D10",
+    "start": "2026-12-04T23:00:00Z",
+    "end": "2026-12-05T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
-    "image": "/media/campaigns/images/e37bb17e-d1ea-4001-9fb6-210771ed63ef.png",
+    "image": "/media/campaigns/images/b38c78de-a95b-439a-a254-1b193d0ffe05.png",
     "url": "https://account.ankama.com/fr/twitch",
     "account_link": "https://account.ankama.com/fr/twitch",
-    "twitch_campaign_id": "e37bb17e-d1ea-4001-9fb6-210771ed63ef"
+    "twitch_campaign_id": "b38c78de-a95b-439a-a254-1b193d0ffe05"
   },
   {
     "game": "WAKFU",
@@ -1817,17 +1862,17 @@
   {
     "game": "Embers of the Uncrowned",
     "status": "upcoming",
-    "campaign": "EOTU Global Test Day2",
-    "start": "2026-12-04T23:00:00Z",
-    "end": "2026-12-05T22:59:59.999Z",
+    "campaign": "EOTU Global Test Day3",
+    "start": "2026-12-05T23:00:00Z",
+    "end": "2026-12-06T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-    "image": "/media/campaigns/images/b0d54606-f4d1-4af4-b6c6-bd2486bcebff.png",
+    "image": "/media/campaigns/images/c45ae0e6-cd30-4f70-97e0-dec34d820762.png",
     "url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
     "account_link": "",
-    "twitch_campaign_id": "b0d54606-f4d1-4af4-b6c6-bd2486bcebff"
+    "twitch_campaign_id": "c45ae0e6-cd30-4f70-97e0-dec34d820762"
   },
   {
     "game": "Fortnite",
@@ -1860,21 +1905,6 @@
     "twitch_campaign_id": "c79d3f2b-2443-489d-bce7-1356b6bbe9dc"
   },
   {
-    "game": "Madden NFL 27",
-    "status": "upcoming",
-    "campaign": "Madden 27 Zero Chill 12/5",
-    "start": "2026-12-05T05:00:00Z",
-    "end": "2026-12-06T04:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/c9a5f348-057c-4970-bda5-0bfeb6d53724.png",
-    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-    "account_link": "",
-    "twitch_campaign_id": "c9a5f348-057c-4970-bda5-0bfeb6d53724"
-  },
-  {
     "game": "Marbles on Stream",
     "status": "upcoming",
     "campaign": "MarbleFest - Dec'26-Day 6",
@@ -1890,18 +1920,33 @@
     "twitch_campaign_id": "08907931-07d3-43f8-b24c-fe162872f1a9"
   },
   {
+    "game": "Rise Online",
+    "status": "upcoming",
+    "campaign": "Mobile Drop 240",
+    "start": "2026-12-05T17:59:00Z",
+    "end": "2026-12-06T17:56:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+    "image": "/media/campaigns/images/cb045fcc-3721-4997-aa3b-5372070d23f3.png",
+    "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+    "account_link": "",
+    "twitch_campaign_id": "cb045fcc-3721-4997-aa3b-5372070d23f3"
+  },
+  {
     "game": "WAKFU",
     "status": "upcoming",
-    "campaign": "Viewer Box 1.94 - D10",
-    "start": "2026-12-04T23:00:00Z",
-    "end": "2026-12-05T22:59:59.999Z",
+    "campaign": "Viewer Box 1.94 - D11",
+    "start": "2026-12-05T23:00:00Z",
+    "end": "2026-12-06T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
-    "image": "/media/campaigns/images/b38c78de-a95b-439a-a254-1b193d0ffe05.png",
+    "image": "/media/campaigns/images/1d911b7d-781b-451d-a63f-4387d3c6d3d2.png",
     "url": "https://account.ankama.com/fr/twitch",
     "account_link": "",
-    "twitch_campaign_id": "b38c78de-a95b-439a-a254-1b193d0ffe05"
+    "twitch_campaign_id": "1d911b7d-781b-451d-a63f-4387d3c6d3d2"
   }
 ]
