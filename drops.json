@@ -75,6 +75,21 @@
     "twitch_campaign_id": "931af1bc-db71-4634-9d4c-cf572870d188"
   },
   {
+    "game": "Apex Legends",
+    "status": "live",
+    "campaign": "Apex Legends Holiday Mode",
+    "start": "2026-12-08T18:00:00Z",
+    "end": "2026-12-18T17:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch Apex Legends or Gift a sub in the Apex Legends category to get an exclusive Chat Badge.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ac686253-2626-4be6-b4c5-1bfae69e5489.png",
+    "url": "https://www.twitch.tv/drops/campaigns",
+    "account_link": "https://www.twitch.tv",
+    "twitch_campaign_id": "bf3d4861-62ea-4ff7-a080-c2c493890819"
+  },
+  {
     "game": "ARC Raiders",
     "status": "live",
     "campaign": "ARC Raiders - Winter 2026",
@@ -195,36 +210,6 @@
     "twitch_campaign_id": "d0fca13c-f7cb-4256-9679-29cfa858411c"
   },
   {
-    "game": "Brawlhalla",
-    "status": "live",
-    "campaign": "Brawl Comm. Tourney Dec26",
-    "start": "2026-12-04T11:00:00Z",
-    "end": "2026-12-08T22:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "December Community Tournament Weekend | Dec 4th 11am UTC - Dec 8th 11pm UTC  1h | Bodvar Esports v6 Color Scheme | 1af9eb61-9192-4b17-918f-00244eb28a21  2h | Qinghua & Baobao Esports v6 Color Scheme | 1c684a31-5781-45f7-ab43-4f72a624033d  3h | Vivi Esports v6 Color Scheme | a7901af5-1c40-43c3-935f-26e99be7f8d5  4h | Imugi Esports v6 Color Scheme | efe840a8-f04c-4970-81bd-1a0f381c5ddb  5h | Superhero In-game title | 83a0c654-e06f-4ff7-8c42-fe3e2a678252",
-    "image": "/media/campaigns/images/493c1ff9-01bc-4719-8cfd-42af8600f93f.png",
-    "url": "https://www.ubisoft.com/help/article/000065532",
-    "account_link": "https://drops-register.ubi.com/",
-    "twitch_campaign_id": "493c1ff9-01bc-4719-8cfd-42af8600f93f"
-  },
-  {
-    "game": "Brawlhalla",
-    "status": "live",
-    "campaign": "Brawl Esport New Legend",
-    "start": "2026-11-18T11:00:00Z",
-    "end": "2026-12-08T22:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "BRAWLHALLA ESPORT UCP New Legend Celebration1h | Lord Vraxx Community Colors v2 Color Scheme |  2h | Dusk Community Colors v2 Color Scheme |  3h | Ransom Community Colors v2 Color Scheme|  4h | Morgwyn Community Colors v3 Color Scheme |  5h | Soulless In-game title | ",
-    "image": "/media/campaigns/images/19dca767-724a-4117-ab36-c04f05018a80.png",
-    "url": "https://www.ubisoft.com/en-us/help/connectivity-and-performance/article/information-about-twitch-drops-for-ubisoft-games/000065532#:~:text=You%20can%20earn%20in%2Dgame,stream%20from%20a%20participating%20channel.",
-    "account_link": "https://drops-register.ubi.com/",
-    "twitch_campaign_id": "19dca767-724a-4117-ab36-c04f05018a80"
-  },
-  {
     "game": "Caliber",
     "status": "live",
     "campaign": "S15D7 Snowy Catch",
@@ -298,21 +283,6 @@
     "url": "https://littygames.net/drops",
     "account_link": "https://littygames.net/drops",
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
-  },
-  {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-08T14:00:00Z",
-    "end": "2026-12-08T17:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/38eb171b-0909-4bfd-8ffb-0fda692cfcc4.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "b1ba6ba6-7bd7-4e16-8cc1-bbb48b35d467"
   },
   {
     "game": "Dead by Daylight",
@@ -467,17 +437,17 @@
   {
     "game": "Embers of the Uncrowned",
     "status": "live",
-    "campaign": "EOTU Global Test Day5",
-    "start": "2026-12-07T23:00:00Z",
-    "end": "2026-12-08T22:59:59.999Z",
+    "campaign": "EOTU Global Test Day6",
+    "start": "2026-12-08T23:00:00Z",
+    "end": "2026-12-09T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-    "image": "/media/campaigns/images/ad65141f-2e7c-48d0-b104-2ec938999d21.png",
+    "image": "/media/campaigns/images/7b518de0-36ee-440d-9a5e-4c8360268773.png",
     "url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
     "account_link": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-    "twitch_campaign_id": "ad65141f-2e7c-48d0-b104-2ec938999d21"
+    "twitch_campaign_id": "7b518de0-36ee-440d-9a5e-4c8360268773"
   },
   {
     "game": "EVE Online",
@@ -598,21 +568,6 @@
     "url": "https://horses.corard.tv/guide/#viewers",
     "account_link": "https://horses.corard.tv/me/",
     "twitch_campaign_id": "f80a972e-96af-4116-bd6b-90a61b1026db"
-  },
-  {
-    "game": "Honkai: Star Rail",
-    "status": "live",
-    "campaign": "V4.7 Honkai: Star Rail",
-    "start": "2026-11-11T01:00:00Z",
-    "end": "2026-12-09T00:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Honkai: Star Rail Drops Campaign",
-    "image": "/media/campaigns/images/a0a98fc0-ccc4-435c-bff4-877b5dc33902.png",
-    "url": "https://act.hoyoverse.com/puzzle/hkrpg/pz_u8LiB2qvFN/index.html?game_biz=hkrpg_global&utm_source=twitch&utm_medium=push",
-    "account_link": "https://act.hoyoverse.com/puzzle/hkrpg/pz_u8LiB2qvFN/index.html?game_biz=hkrpg_global&utm_source=twitch&utm_medium=push",
-    "twitch_campaign_id": "a0a98fc0-ccc4-435c-bff4-877b5dc33902"
   },
   {
     "game": "Hunt Club On Stream",
@@ -748,21 +703,6 @@
     "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
     "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
     "twitch_campaign_id": "f46990b2-320f-4999-9d6b-a27a900adbcc"
-  },
-  {
-    "game": "Mahjong Soul",
-    "status": "live",
-    "campaign": "26/11 Frieren Collab",
-    "start": "2026-11-17T03:00:00Z",
-    "end": "2026-12-08T20:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch stream to earn in-game rewards. Before connecting your accounts, go to [Mahjong Soul > Settings > Other > User Center] to confirm your bound email address. More detailed information about Twitch Drops and rules can be found on this website. *Please contact us if you encounter any problems. CS email: mjs.cs@yo-star.com",
-    "image": "/media/campaigns/images/60db69f2-75b5-45c6-8edd-28721d8a038e.jpeg",
-    "url": "https://mjsoul.yo-star.com/twitch-drops",
-    "account_link": "https://mjsoul.yo-star.com/twitch-drops",
-    "twitch_campaign_id": "60db69f2-75b5-45c6-8edd-28721d8a038e"
   },
   {
     "game": "Marathon",
@@ -1095,6 +1035,36 @@
     "twitch_campaign_id": "89eaa2c7-1ed8-4ace-8f49-710780d1904b"
   },
   {
+    "game": "Overwatch",
+    "status": "live",
+    "campaign": "S6: Chasing Shadows",
+    "start": "2026-12-08T19:00:00Z",
+    "end": "2027-01-05T18:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "A mystery is unraveling in Overwatch Season 6. Leave no stone unturned with Hudson, a new high-mobility Damage Hero and Omnic detective built to close the distance and stay on the move. Follow the trail into a four-week 6v6 Role Queue Competitive mini-season, explore the newly reworked Blizzard World, and track down surprises and dust up clues hidden throughout the season. Winter Wanderland brings in the cheerwith a Hudson-centered meta event and the return of Mischief & Magic Wonderland. Finally a new Ashe Mythic Hero Skin, Zarya Mythic Weapon Skin, seasonal cosmetics, and more will reward your eagle-eyed investigation. Pay attention, every discovery could be a clue to what comes next.",
+    "image": "/media/campaigns/images/fab4deeb-303d-44cb-84db-a077475dd537.png",
+    "url": "https://us.forums.blizzard.com/en/overwatch/t/season-6-chasing-shadows-launch-twitch-drops/1049473",
+    "account_link": "https://account.battle.net/connections",
+    "twitch_campaign_id": "fab4deeb-303d-44cb-84db-a077475dd537"
+  },
+  {
+    "game": "Palia",
+    "status": "live",
+    "campaign": "Beyond the Veil",
+    "start": "2026-12-08T18:00:00Z",
+    "end": "2026-12-29T17:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Bundle up for Winter’s Echo: Beyond the Veil (patch 0.209) Twitch Drops! Tune in to your favorite Palia creators and earn rewards to help you celebrate Haute Holidays, collect a frosty new Snowpod, and cuddle up with a Snowman Giga Plush!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ddb3a9a4-b240-4665-b7bb-47458566d065.png",
+    "url": "https://palia.com/news/209-twitch-drops",
+    "account_link": "https://accounts.palia.com",
+    "twitch_campaign_id": "d29dc79b-5b55-4ed3-8b55-da1606c5aa98"
+  },
+  {
     "game": "Phasmophobia",
     "status": "live",
     "campaign": "Winter's Jest 2026",
@@ -1247,32 +1217,32 @@
   {
     "game": "Rise Online World",
     "status": "live",
-    "campaign": "ROW Drop 671",
-    "start": "2026-12-07T17:59:00Z",
-    "end": "2026-12-08T17:56:59.999Z",
+    "campaign": "ROW Drop 672",
+    "start": "2026-12-08T17:59:00Z",
+    "end": "2026-12-09T17:56:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "/media/campaigns/images/1183f468-5079-4b52-b70b-6ccae1b071c4.jpeg",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/225663a4-5f91-48ac-a374-33542dd549cf.png",
     "url": "https://www.riseonlineworld.com/usercp?do=twitch",
     "account_link": "https://www.riseonlineworld.com/usercp?do=twitch",
-    "twitch_campaign_id": "1183f468-5079-4b52-b70b-6ccae1b071c4"
+    "twitch_campaign_id": "a1d3512c-5554-4472-a79b-833fa604a212"
   },
   {
     "game": "Rise Online World",
     "status": "live",
-    "campaign": "Mobile Drop 242",
-    "start": "2026-12-07T17:59:00Z",
-    "end": "2026-12-08T17:56:59.999Z",
+    "campaign": "Mobile Drop 243",
+    "start": "2026-12-08T17:59:00Z",
+    "end": "2026-12-09T17:56:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "/media/campaigns/images/925a9a7a-49f4-4fa4-bd8e-4a7e6aa63263.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/933eae7d-4f46-4a3a-9535-641e684d2782.png",
     "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
     "account_link": "https://mobile.riseonlineworld.com/usercp?do=twitch",
-    "twitch_campaign_id": "925a9a7a-49f4-4fa4-bd8e-4a7e6aa63263"
+    "twitch_campaign_id": "1b247a1e-8c3e-4f36-a88d-1d4c53129b6d"
   },
   {
     "game": "Rivals of Aether II",
@@ -1530,21 +1500,6 @@
     "twitch_campaign_id": "9ee95ff0-3fbe-490b-882a-ddb0afb6bee5"
   },
   {
-    "game": "Tanki Online",
-    "status": "live",
-    "campaign": "WM 2026 LS R5",
-    "start": "2026-12-08T17:00:00Z",
-    "end": "2026-12-08T19:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch Tanki Online eSports match livestreams and get Epic Keys in Tanki Online",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/13c5fcd3-5e19-4ea6-a8aa-5ac6ce22e9a6.jpeg",
-    "url": "https://tankionline.com/",
-    "account_link": "https://tankionline.com/play/",
-    "twitch_campaign_id": "90fc8ae3-3b1f-4ac8-b213-d8bc1413d7ae"
-  },
-  {
     "game": "The First Descendant",
     "status": "live",
     "campaign": "Season 4 Episode 2 Drops",
@@ -1578,16 +1533,16 @@
     "game": "The Quinfall",
     "status": "live",
     "campaign": "November Drops",
-    "start": "2026-12-08T00:00:00Z",
-    "end": "2026-12-08T23:59:59.999Z",
+    "start": "2026-12-09T00:00:00Z",
+    "end": "2026-12-09T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "/media/campaigns/images/fb0a86cd-fc17-47b1-8e75-e176388a0b5f.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5f1a7de5-f222-4d5d-b200-0cd642722213.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "fb0a86cd-fc17-47b1-8e75-e176388a0b5f"
+    "twitch_campaign_id": "34d1c882-3cec-42da-a882-e1098a551d8e"
   },
   {
     "game": "The Witcher 3: Wild Hunt Remastered",
@@ -1922,17 +1877,17 @@
   {
     "game": "World of Warships",
     "status": "live",
-    "campaign": "15.11 French Xmas Drop",
-    "start": "2026-12-08T17:00:00Z",
-    "end": "2026-12-08T19:59:59.999Z",
+    "campaign": "15.11 WOWS Channel Drop2",
+    "start": "2026-12-08T23:00:00Z",
+    "end": "2026-12-15T22:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e3a6af46-9d74-4e92-9b77-5a1a87066250.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/85aa0263-cd36-44b3-ac03-123c3a0d16a3.png",
     "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
     "account_link": "https://wargaming.net/personal/",
-    "twitch_campaign_id": "eabc7738-ba74-45d1-a589-8787801a8e10"
+    "twitch_campaign_id": "599503e4-7794-438d-968d-4f2f054b5d42"
   },
   {
     "game": "World of Warships",
@@ -1948,21 +1903,6 @@
     "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
     "account_link": "https://wargaming.net/personal/",
     "twitch_campaign_id": "feb3deed-ad52-46f0-b102-65bfe3c8e3ce"
-  },
-  {
-    "game": "World of Warships",
-    "status": "live",
-    "campaign": "15.11 Mystery Drop",
-    "start": "2026-12-02T23:00:00Z",
-    "end": "2026-12-08T22:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-    "image": "/media/campaigns/images/bf206882-937d-489d-83e8-6fd0ce4beedd.png",
-    "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-    "account_link": "https://wargaming.net/personal/",
-    "twitch_campaign_id": "bf206882-937d-489d-83e8-6fd0ce4beedd"
   },
   {
     "game": "Wuthering Waves",
@@ -2010,21 +1950,6 @@
     "twitch_campaign_id": "6b445d1e-8f68-4908-9331-0c4668ed4f5a"
   },
   {
-    "game": "Apex Legends",
-    "status": "upcoming",
-    "campaign": "Apex Legends Holiday Mode",
-    "start": "2026-12-08T18:00:00Z",
-    "end": "2026-12-18T17:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch Apex Legends or Gift a sub in the Apex Legends category to get an exclusive Chat Badge.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ac686253-2626-4be6-b4c5-1bfae69e5489.png",
-    "url": "https://www.twitch.tv/drops/campaigns",
-    "account_link": "",
-    "twitch_campaign_id": "bf3d4861-62ea-4ff7-a080-c2c493890819"
-  },
-  {
     "game": "Black Desert",
     "status": "upcoming",
     "campaign": "2026 BDO Drops (Dec 9)",
@@ -2053,20 +1978,5 @@
     "url": "https://www.ubisoft.com/en-us/help/connectivity-and-performance/article/information-about-twitch-drops-for-ubisoft-games/000065532#:~:text=You%20can%20earn%20in%2Dgame,stream%20from%20a%20participating%20channel.",
     "account_link": "",
     "twitch_campaign_id": "1107d6c9-067d-4b6d-a343-b6110c0b64a3"
-  },
-  {
-    "game": "Embers of the Uncrowned",
-    "status": "upcoming",
-    "campaign": "EOTU Global Test Day6",
-    "start": "2026-12-08T23:00:00Z",
-    "end": "2026-12-09T22:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-    "image": "/media/campaigns/images/7b518de0-36ee-440d-9a5e-4c8360268773.png",
-    "url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-    "account_link": "",
-    "twitch_campaign_id": "7b518de0-36ee-440d-9a5e-4c8360268773"
   }
 ]
