@@ -2,7 +2,7 @@
   {
     "name": "Counter-Strike 2",
     "platform": "Steam",
-    "metric": 579687,
+    "metric": 1017743,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
@@ -16,7 +16,7 @@
   {
     "name": "Dota 2",
     "platform": "Steam",
-    "metric": 457202,
+    "metric": 720241,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
@@ -30,7 +30,7 @@
   {
     "name": "PUBG: BATTLEGROUNDS",
     "platform": "Steam",
-    "metric": 327755,
+    "metric": 190127,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
@@ -42,44 +42,9 @@
     "id": 3
   },
   {
-    "name": "Apex Legends",
-    "platform": "Steam",
-    "metric": 99353,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
-    "appid": 1172470,
-    "drops_enabled": true,
-    "drops": [
-      {
-        "game": "Apex Legends",
-        "status": "live",
-        "campaign": "Apex Legends Holiday Mode",
-        "start": "2026-12-08T18:00:00Z",
-        "end": "2026-12-18T17:59:59.999Z",
-        "watch_time": "",
-        "requirements": [],
-        "rewards": [],
-        "description": "Watch Apex Legends or Gift a sub in the Apex Legends category to get an exclusive Chat Badge.",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ac686253-2626-4be6-b4c5-1bfae69e5489.png",
-        "url": "https://www.twitch.tv/drops/campaigns",
-        "account_link": "https://www.twitch.tv",
-        "twitch_campaign_id": "bf3d4861-62ea-4ff7-a080-c2c493890819"
-      }
-    ],
-    "badges": [
-      {
-        "name": "Drop actif",
-        "icon": "🎁"
-      }
-    ],
-    "emotes": [],
-    "id": 4
-  },
-  {
     "name": "Rust",
     "platform": "Steam",
-    "metric": 69947,
+    "metric": 116655,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/252490/header.jpg",
@@ -289,12 +254,12 @@
       }
     ],
     "emotes": [],
-    "id": 5
+    "id": 4
   },
   {
     "name": "Cyberpunk 2077",
     "platform": "Steam",
-    "metric": 54722,
+    "metric": 69564,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
@@ -303,12 +268,61 @@
     "drops": [],
     "badges": [],
     "emotes": [],
+    "id": 5
+  },
+  {
+    "name": "Apex Legends",
+    "platform": "Steam",
+    "metric": 64313,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
+    "appid": 1172470,
+    "drops_enabled": true,
+    "drops": [
+      {
+        "game": "Apex Legends",
+        "status": "live",
+        "campaign": "Apex Legends Holiday Mode",
+        "start": "2026-12-08T18:00:00Z",
+        "end": "2026-12-18T17:59:59.999Z",
+        "watch_time": "",
+        "requirements": [],
+        "rewards": [],
+        "description": "Watch Apex Legends or Gift a sub in the Apex Legends category to get an exclusive Chat Badge.",
+        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ac686253-2626-4be6-b4c5-1bfae69e5489.png",
+        "url": "https://www.twitch.tv/drops/campaigns",
+        "account_link": "https://www.twitch.tv",
+        "twitch_campaign_id": "bf3d4861-62ea-4ff7-a080-c2c493890819"
+      }
+    ],
+    "badges": [
+      {
+        "name": "Drop actif",
+        "icon": "🎁"
+      }
+    ],
+    "emotes": [],
     "id": 6
+  },
+  {
+    "name": "Grand Theft Auto V",
+    "platform": "Steam",
+    "metric": 57082,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
+    "appid": 271590,
+    "drops_enabled": false,
+    "drops": [],
+    "badges": [],
+    "emotes": [],
+    "id": 7
   },
   {
     "name": "Dead by Daylight",
     "platform": "Steam",
-    "metric": 42178,
+    "metric": 56474,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg",
@@ -338,26 +352,26 @@
       }
     ],
     "emotes": [],
-    "id": 7
+    "id": 8
   },
   {
-    "name": "Grand Theft Auto V",
+    "name": "Baldur's Gate 3",
     "platform": "Steam",
-    "metric": 38268,
+    "metric": 46684,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
-    "appid": 271590,
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
+    "appid": 1086940,
     "drops_enabled": false,
     "drops": [],
     "badges": [],
     "emotes": [],
-    "id": 8
+    "id": 9
   },
   {
     "name": "Helldivers 2",
     "platform": "Steam",
-    "metric": 38088,
+    "metric": 37421,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/553850/header.jpg",
@@ -366,30 +380,16 @@
     "drops": [],
     "badges": [],
     "emotes": [],
-    "id": 9
+    "id": 10
   },
   {
     "name": "Palworld",
     "platform": "Steam",
-    "metric": 33948,
+    "metric": 32928,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
     "appid": 1623730,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
-    "emotes": [],
-    "id": 10
-  },
-  {
-    "name": "Baldur's Gate 3",
-    "platform": "Steam",
-    "metric": 33051,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
-    "appid": 1086940,
     "drops_enabled": false,
     "drops": [],
     "badges": [],
@@ -399,7 +399,7 @@
   {
     "name": "Left 4 Dead 2",
     "platform": "Steam",
-    "metric": 28718,
+    "metric": 25321,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
@@ -413,7 +413,7 @@
   {
     "name": "Terraria",
     "platform": "Steam",
-    "metric": 24884,
+    "metric": 24483,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg",
@@ -427,7 +427,7 @@
   {
     "name": "Elden Ring",
     "platform": "Steam",
-    "metric": 20960,
+    "metric": 23887,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
@@ -462,7 +462,7 @@
   {
     "name": "Monster Hunter: World",
     "platform": "Steam",
-    "metric": 13123,
+    "metric": 7744,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/header.jpg",
