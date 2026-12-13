@@ -2,7 +2,7 @@
   {
     "name": "Counter-Strike 2",
     "platform": "Steam",
-    "metric": 1017743,
+    "metric": 1050610,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
@@ -16,7 +16,7 @@
   {
     "name": "Dota 2",
     "platform": "Steam",
-    "metric": 720241,
+    "metric": 837874,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
@@ -30,21 +30,77 @@
   {
     "name": "PUBG: BATTLEGROUNDS",
     "platform": "Steam",
-    "metric": 190127,
+    "metric": 705544,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
     "appid": 578080,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
+    "drops_enabled": true,
+    "drops": [
+      {
+        "game": "PUBG: BATTLEGROUNDS",
+        "status": "live",
+        "campaign": "PUBG UNITED 2026 Drops D3",
+        "start": "2026-12-13T09:00:00Z",
+        "end": "2026-12-13T14:59:59.999Z",
+        "watch_time": "",
+        "requirements": [],
+        "rewards": [],
+        "description": "🏆 Watch the crowning of this year's PUBG champion and get your Drops!",
+        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/38e9fb2f-fdb5-4e13-9d7a-a44fdd3dce77.png",
+        "url": "https://accounts.krafton.com",
+        "account_link": "https://accounts.krafton.com",
+        "twitch_campaign_id": "20586f0a-70bb-433a-b3ed-4b5fcfab9112"
+      }
+    ],
+    "badges": [
+      {
+        "name": "Drop actif",
+        "icon": "🎁"
+      }
+    ],
     "emotes": [],
     "id": 3
   },
   {
+    "name": "Apex Legends",
+    "platform": "Steam",
+    "metric": 171321,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
+    "appid": 1172470,
+    "drops_enabled": true,
+    "drops": [
+      {
+        "game": "Apex Legends",
+        "status": "live",
+        "campaign": "Apex Legends Holiday Mode",
+        "start": "2026-12-08T18:00:00Z",
+        "end": "2026-12-18T17:59:59.999Z",
+        "watch_time": "",
+        "requirements": [],
+        "rewards": [],
+        "description": "Watch Apex Legends or Gift a sub in the Apex Legends category to get an exclusive Chat Badge.",
+        "image": "/media/campaigns/images/bf3d4861-62ea-4ff7-a080-c2c493890819.png",
+        "url": "https://www.twitch.tv/drops/campaigns",
+        "account_link": "https://www.twitch.tv",
+        "twitch_campaign_id": "bf3d4861-62ea-4ff7-a080-c2c493890819"
+      }
+    ],
+    "badges": [
+      {
+        "name": "Drop actif",
+        "icon": "🎁"
+      }
+    ],
+    "emotes": [],
+    "id": 4
+  },
+  {
     "name": "Rust",
     "platform": "Steam",
-    "metric": 116655,
+    "metric": 111181,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/252490/header.jpg",
@@ -121,7 +177,7 @@
         "requirements": [],
         "rewards": [],
         "description": "Twitch Rivals Rust Team Battle is back!  https://twitch.facepunch.com/",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/76eee2c4-face-482b-a8cc-d9e02fe5b161.png",
+        "image": "/media/campaigns/images/5272e401-983c-4bbe-88ec-d19e6a510593.png",
         "url": "https://twitch.facepunch.com/",
         "account_link": "https://twitch.facepunch.com/connect",
         "twitch_campaign_id": "5272e401-983c-4bbe-88ec-d19e6a510593"
@@ -136,7 +192,7 @@
         "requirements": [],
         "rewards": [],
         "description": "Twitch Rivals Rust Team Battle is back!  https://twitch.facepunch.com/",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/06483e2a-970b-4b88-914f-eba3a3d769ad.png",
+        "image": "/media/campaigns/images/cd199d73-28ac-4e7b-a7db-a6900707a990.png",
         "url": "https://twitch.facepunch.com/",
         "account_link": "https://twitch.facepunch.com/connect",
         "twitch_campaign_id": "cd199d73-28ac-4e7b-a7db-a6900707a990"
@@ -151,7 +207,7 @@
         "requirements": [],
         "rewards": [],
         "description": "Twitch Rivals Rust Team Battle is back!  https://twitch.facepunch.com/",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0f64f082-dd8f-4b89-92e3-ad4ce4faf173.png",
+        "image": "/media/campaigns/images/584f1418-3d80-468c-9a2c-aa38b6851faa.png",
         "url": "https://twitch.facepunch.com/",
         "account_link": "https://twitch.facepunch.com/connect",
         "twitch_campaign_id": "584f1418-3d80-468c-9a2c-aa38b6851faa"
@@ -166,7 +222,7 @@
         "requirements": [],
         "rewards": [],
         "description": "Twitch Rivals Rust Team Battle is back!  https://twitch.facepunch.com/",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e627776e-59e7-48a9-9632-04ca3c1c8a16.png",
+        "image": "/media/campaigns/images/aa6004fc-3377-4fc9-8239-e3d51a97ac4e.png",
         "url": "https://twitch.facepunch.com/",
         "account_link": "https://twitch.facepunch.com/connect",
         "twitch_campaign_id": "aa6004fc-3377-4fc9-8239-e3d51a97ac4e"
@@ -226,7 +282,7 @@
         "requirements": [],
         "rewards": [],
         "description": "Twitch Rivals Rust Team Battle is back!  https://twitch.facepunch.com/",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/65a6377a-2be7-43da-bec4-695f3588754b.png",
+        "image": "/media/campaigns/images/39268c35-745f-4ab5-aaba-b132ce4a9979.png",
         "url": "https://twitch.facepunch.com/",
         "account_link": "https://twitch.facepunch.com/connect",
         "twitch_campaign_id": "39268c35-745f-4ab5-aaba-b132ce4a9979"
@@ -254,61 +310,12 @@
       }
     ],
     "emotes": [],
-    "id": 4
-  },
-  {
-    "name": "Cyberpunk 2077",
-    "platform": "Steam",
-    "metric": 69564,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
-    "appid": 1091500,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
-    "emotes": [],
     "id": 5
-  },
-  {
-    "name": "Apex Legends",
-    "platform": "Steam",
-    "metric": 64313,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
-    "appid": 1172470,
-    "drops_enabled": true,
-    "drops": [
-      {
-        "game": "Apex Legends",
-        "status": "live",
-        "campaign": "Apex Legends Holiday Mode",
-        "start": "2026-12-08T18:00:00Z",
-        "end": "2026-12-18T17:59:59.999Z",
-        "watch_time": "",
-        "requirements": [],
-        "rewards": [],
-        "description": "Watch Apex Legends or Gift a sub in the Apex Legends category to get an exclusive Chat Badge.",
-        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ac686253-2626-4be6-b4c5-1bfae69e5489.png",
-        "url": "https://www.twitch.tv/drops/campaigns",
-        "account_link": "https://www.twitch.tv",
-        "twitch_campaign_id": "bf3d4861-62ea-4ff7-a080-c2c493890819"
-      }
-    ],
-    "badges": [
-      {
-        "name": "Drop actif",
-        "icon": "🎁"
-      }
-    ],
-    "emotes": [],
-    "id": 6
   },
   {
     "name": "Grand Theft Auto V",
     "platform": "Steam",
-    "metric": 57082,
+    "metric": 77660,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
@@ -317,12 +324,40 @@
     "drops": [],
     "badges": [],
     "emotes": [],
+    "id": 6
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "platform": "Steam",
+    "metric": 69030,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+    "appid": 1091500,
+    "drops_enabled": false,
+    "drops": [],
+    "badges": [],
+    "emotes": [],
     "id": 7
+  },
+  {
+    "name": "Palworld",
+    "platform": "Steam",
+    "metric": 50137,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
+    "appid": 1623730,
+    "drops_enabled": false,
+    "drops": [],
+    "badges": [],
+    "emotes": [],
+    "id": 8
   },
   {
     "name": "Dead by Daylight",
     "platform": "Steam",
-    "metric": 56474,
+    "metric": 48408,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg",
@@ -352,12 +387,12 @@
       }
     ],
     "emotes": [],
-    "id": 8
+    "id": 9
   },
   {
     "name": "Baldur's Gate 3",
     "platform": "Steam",
-    "metric": 46684,
+    "metric": 36526,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
@@ -366,12 +401,12 @@
     "drops": [],
     "badges": [],
     "emotes": [],
-    "id": 9
+    "id": 10
   },
   {
     "name": "Helldivers 2",
     "platform": "Steam",
-    "metric": 37421,
+    "metric": 36302,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/553850/header.jpg",
@@ -380,40 +415,12 @@
     "drops": [],
     "badges": [],
     "emotes": [],
-    "id": 10
-  },
-  {
-    "name": "Palworld",
-    "platform": "Steam",
-    "metric": 32928,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
-    "appid": 1623730,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
-    "emotes": [],
     "id": 11
-  },
-  {
-    "name": "Left 4 Dead 2",
-    "platform": "Steam",
-    "metric": 25321,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
-    "appid": 550,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
-    "emotes": [],
-    "id": 12
   },
   {
     "name": "Terraria",
     "platform": "Steam",
-    "metric": 24483,
+    "metric": 31971,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg",
@@ -422,12 +429,12 @@
     "drops": [],
     "badges": [],
     "emotes": [],
-    "id": 13
+    "id": 12
   },
   {
     "name": "Elden Ring",
     "platform": "Steam",
-    "metric": 23887,
+    "metric": 26173,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
@@ -457,12 +464,26 @@
       }
     ],
     "emotes": [],
+    "id": 13
+  },
+  {
+    "name": "Left 4 Dead 2",
+    "platform": "Steam",
+    "metric": 22950,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
+    "appid": 550,
+    "drops_enabled": false,
+    "drops": [],
+    "badges": [],
+    "emotes": [],
     "id": 14
   },
   {
     "name": "Monster Hunter: World",
     "platform": "Steam",
-    "metric": 7744,
+    "metric": 18367,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/header.jpg",
