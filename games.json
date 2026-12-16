@@ -2,7 +2,7 @@
   {
     "name": "Counter-Strike 2",
     "platform": "Steam",
-    "metric": 1031525,
+    "metric": 511744,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
@@ -16,7 +16,7 @@
   {
     "name": "Dota 2",
     "platform": "Steam",
-    "metric": 761116,
+    "metric": 344595,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
@@ -30,7 +30,7 @@
   {
     "name": "PUBG: BATTLEGROUNDS",
     "platform": "Steam",
-    "metric": 377117,
+    "metric": 99684,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
@@ -44,7 +44,7 @@
   {
     "name": "Rust",
     "platform": "Steam",
-    "metric": 93255,
+    "metric": 56525,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/252490/header.jpg",
@@ -65,6 +65,21 @@
         "url": "https://www.twitch.tv/drops/campaigns",
         "account_link": "https://www.twitch.tv",
         "twitch_campaign_id": "bd41149a-6005-4aeb-9f25-2026234a0493"
+      },
+      {
+        "game": "Rust",
+        "status": "upcoming",
+        "campaign": "Rustmas 2026",
+        "start": "2026-12-17T19:00:00Z",
+        "end": "2027-01-07T18:59:59.999Z",
+        "watch_time": "",
+        "requirements": [],
+        "rewards": [],
+        "description": "Rustmas 2026!  Category-wide Holiday themed drop rewards! https://twitch.facepunch.com/",
+        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1bdc40c7-925c-4472-a8ed-9792269085c0.png",
+        "url": "https://twitch.facepunch.com/",
+        "account_link": "",
+        "twitch_campaign_id": "f7bc6f24-22e9-4c97-a700-ef2703a4e424"
       }
     ],
     "badges": [
@@ -79,7 +94,7 @@
   {
     "name": "Apex Legends",
     "platform": "Steam",
-    "metric": 88472,
+    "metric": 42178,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
@@ -112,23 +127,9 @@
     "id": 5
   },
   {
-    "name": "Grand Theft Auto V",
-    "platform": "Steam",
-    "metric": 63768,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
-    "appid": 271590,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
-    "emotes": [],
-    "id": 6
-  },
-  {
     "name": "Cyberpunk 2077",
     "platform": "Steam",
-    "metric": 47640,
+    "metric": 38696,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
@@ -137,26 +138,12 @@
     "drops": [],
     "badges": [],
     "emotes": [],
-    "id": 7
-  },
-  {
-    "name": "Palworld",
-    "platform": "Steam",
-    "metric": 47295,
-    "metric_label": "Joueurs actifs",
-    "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
-    "appid": 1623730,
-    "drops_enabled": false,
-    "drops": [],
-    "badges": [],
-    "emotes": [],
-    "id": 8
+    "id": 6
   },
   {
     "name": "Dead by Daylight",
     "platform": "Steam",
-    "metric": 45494,
+    "metric": 37242,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg",
@@ -186,12 +173,40 @@
       }
     ],
     "emotes": [],
+    "id": 7
+  },
+  {
+    "name": "Palworld",
+    "platform": "Steam",
+    "metric": 33272,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
+    "appid": 1623730,
+    "drops_enabled": false,
+    "drops": [],
+    "badges": [],
+    "emotes": [],
+    "id": 8
+  },
+  {
+    "name": "Grand Theft Auto V",
+    "platform": "Steam",
+    "metric": 31294,
+    "metric_label": "Joueurs actifs",
+    "trend": "+0%",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
+    "appid": 271590,
+    "drops_enabled": false,
+    "drops": [],
+    "badges": [],
+    "emotes": [],
     "id": 9
   },
   {
     "name": "Helldivers 2",
     "platform": "Steam",
-    "metric": 35124,
+    "metric": 29569,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/553850/header.jpg",
@@ -205,7 +220,7 @@
   {
     "name": "Baldur's Gate 3",
     "platform": "Steam",
-    "metric": 29580,
+    "metric": 28431,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
@@ -217,13 +232,13 @@
     "id": 11
   },
   {
-    "name": "Terraria",
+    "name": "Left 4 Dead 2",
     "platform": "Steam",
-    "metric": 22748,
+    "metric": 20629,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg",
-    "appid": 105600,
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
+    "appid": 550,
     "drops_enabled": false,
     "drops": [],
     "badges": [],
@@ -231,13 +246,13 @@
     "id": 12
   },
   {
-    "name": "Left 4 Dead 2",
+    "name": "Terraria",
     "platform": "Steam",
-    "metric": 19483,
+    "metric": 18371,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
-    "appid": 550,
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg",
+    "appid": 105600,
     "drops_enabled": false,
     "drops": [],
     "badges": [],
@@ -247,7 +262,7 @@
   {
     "name": "Elden Ring",
     "platform": "Steam",
-    "metric": 19428,
+    "metric": 15611,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
@@ -282,7 +297,7 @@
   {
     "name": "Monster Hunter: World",
     "platform": "Steam",
-    "metric": 10869,
+    "metric": 6055,
     "metric_label": "Joueurs actifs",
     "trend": "+0%",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/header.jpg",
