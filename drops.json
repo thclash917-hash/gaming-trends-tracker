@@ -62,17 +62,17 @@
   {
     "game": "Albion Online",
     "status": "live",
-    "campaign": "Dragonfire 16 - #4/7",
-    "start": "2026-12-17T10:00:00Z",
-    "end": "2026-12-18T09:29:59.999Z",
+    "campaign": "Dragonfire 16 - #5/7",
+    "start": "2026-12-18T10:00:00Z",
+    "end": "2026-12-19T09:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/618600ad-5561-432e-99a4-5a7890d95dff.png",
+    "image": "/media/campaigns/images/6b1aa4f0-f0c5-463c-8d81-8e5d4b92a506.png",
     "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
     "account_link": "https://albiononline.com/twitch",
-    "twitch_campaign_id": "a027fb4c-d711-42a5-be9d-11c983eae8f7"
+    "twitch_campaign_id": "6b1aa4f0-f0c5-463c-8d81-8e5d4b92a506"
   },
   {
     "game": "Aniimo",
@@ -165,19 +165,34 @@
     "twitch_campaign_id": "523c63f8-d18c-4cad-8ca6-ad2500fee934"
   },
   {
+    "game": "Battlefield REDSEC",
+    "status": "live",
+    "campaign": "Elite Series Match Day #3",
+    "start": "2026-12-18T08:00:00Z",
+    "end": "2026-12-19T07:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Tune in and support your favorite creators streaming Battlefield REDSEC to unlock Twitch Drops celebrating the Elite Series.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3bbd30a8-d8a3-483f-8823-18b07ec62a82.png",
+    "url": "https://www.ea.com/games/battlefield/battlefield-6/event/bf6-twitch-drops",
+    "account_link": "https://ea.com/twitchlinking",
+    "twitch_campaign_id": "aec68b76-4b58-49a9-85b0-8870080c3829"
+  },
+  {
     "game": "Black Desert",
     "status": "live",
-    "campaign": "Agent Awakening (Dec. 17)",
-    "start": "2026-12-17T12:00:00Z",
-    "end": "2026-12-18T11:59:59.999Z",
+    "campaign": "Agent Awakening (Dec. 18)",
+    "start": "2026-12-18T12:00:00Z",
+    "end": "2026-12-19T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "image": "/media/campaigns/images/c2dd0493-9dab-4d54-b7fe-8e0648af4044.jpeg",
+    "image": "/media/campaigns/images/bc595e40-335e-447c-b872-f330c5ca4b98.jpeg",
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "c2dd0493-9dab-4d54-b7fe-8e0648af4044"
+    "twitch_campaign_id": "bc595e40-335e-447c-b872-f330c5ca4b98"
   },
   {
     "game": "Black Desert",
@@ -330,6 +345,21 @@
     "twitch_campaign_id": "ec528437-ede3-437f-abfe-8f0266d99be0"
   },
   {
+    "game": "Chrono CCG",
+    "status": "live",
+    "campaign": "Grand Prix Day 1 and 2",
+    "start": "2026-12-18T11:00:00Z",
+    "end": "2026-12-19T22:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch Chrono CCG Grand Prix streams and earn 1 Escalation Pack for each hour watched, up to 5 packs. Watch time adds up across Day 1 and Day 2.",
+    "image": "/media/campaigns/images/41cbc7cd-20d8-4079-8d1b-6c8de035c452.png",
+    "url": "https://playchrono.com/twitch",
+    "account_link": "https://playchrono.com/twitch",
+    "twitch_campaign_id": "41cbc7cd-20d8-4079-8d1b-6c8de035c452"
+  },
+  {
     "game": "Coin Pusher Live",
     "status": "live",
     "campaign": "Christmas 2026",
@@ -345,6 +375,21 @@
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
   },
   {
+    "game": "Coryphaeus Championships",
+    "status": "live",
+    "campaign": "December Drops",
+    "start": "2026-12-18T12:00:00Z",
+    "end": "2026-12-18T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Coryphaeus Winter Drops",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7fc739f8-b80d-4902-a34f-1f8ee7442742.png",
+    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+    "twitch_campaign_id": "f1821f72-b1be-4d8c-960e-3fe1c6a1c8c5"
+  },
+  {
     "game": "Dead by Daylight",
     "status": "live",
     "campaign": "DbD: Terrifier",
@@ -358,21 +403,6 @@
     "url": "https://account.bhvr.com/twitch/dbd",
     "account_link": "https://account.bhvr.com/twitch/dbd",
     "twitch_campaign_id": "55b465d9-9e42-4720-a626-6abc6977eb24"
-  },
-  {
-    "game": "Delta Force",
-    "status": "live",
-    "campaign": "Streamer rumble Day1",
-    "start": "2026-12-17T19:00:00Z",
-    "end": "2026-12-18T07:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "NICKMERCS, summit1g, iiTzTimmy, cloakzy, HutchMF and Gingy are stepping up as captains in Delta Force Streamer Rumble. Watch them bid for teammates in a live player auction, build their dream squads and battle for up to $50,000 in cash prizes.  \nSix teams. Four rounds. One title. Will the captains spend big on their dream teammates, or save draft coins to get first pick of the tactical cards? Catch the live draft, then watch those cards turn the tide in the Finals.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b000ed4a-2a9f-4116-b2fc-972ffdd3f122.png",
-    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-    "account_link": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-    "twitch_campaign_id": "b5f882f8-9c45-44bd-b520-24868576e91c"
   },
   {
     "game": "Delta Force",
@@ -508,6 +538,21 @@
     "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
     "account_link": "https://www.twitch.tv/",
     "twitch_campaign_id": "1433590a-3ea2-480c-95ed-92e0e5ac6c96"
+  },
+  {
+    "game": "EA Sports College Football 27",
+    "status": "live",
+    "campaign": "Permafrost Open Directory",
+    "start": "2026-12-18T05:00:00Z",
+    "end": "2026-12-22T04:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Celebrate Permafrost by watching your favorite creators play College Football 27 and earn drops to power up your ultimate team! ",
+    "image": "/media/campaigns/images/c3de4aef-c0e0-4d02-934a-a3beb20c65ef.png",
+    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+    "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+    "twitch_campaign_id": "c3de4aef-c0e0-4d02-934a-a3beb20c65ef"
   },
   {
     "game": "EA Sports FC 27",
@@ -977,17 +1022,17 @@
   {
     "game": "Madden NFL 27",
     "status": "live",
-    "campaign": "Madden 27 ZC 12/17",
-    "start": "2026-12-17T05:00:00Z",
-    "end": "2026-12-18T04:59:59.999Z",
+    "campaign": "Madden 27 ZC 12/18",
+    "start": "2026-12-18T05:00:00Z",
+    "end": "2026-12-19T04:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/04bf2fd4-fd21-42c4-8588-4bf413272bf7.png",
+    "image": "/media/campaigns/images/a428375d-8a16-40d9-a016-a84441579dbb.png",
     "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
     "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-    "twitch_campaign_id": "712cd1c8-4ea9-4a93-9cfc-848c67feeefd"
+    "twitch_campaign_id": "a428375d-8a16-40d9-a016-a84441579dbb"
   },
   {
     "game": "Marathon",
@@ -1033,6 +1078,21 @@
     "url": "https://kid.kabam.com/v1/kid/account/login",
     "account_link": "https://kid.kabam.com/v1/kid/account/login",
     "twitch_campaign_id": "2e114f8e-ce45-48a1-8cd1-dd3840fbb265"
+  },
+  {
+    "game": "Marvel Rivals",
+    "status": "live",
+    "campaign": "Doomsday Thunderstorm",
+    "start": "2026-12-18T12:00:00Z",
+    "end": "2027-01-08T08:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch Marvel Rivals streams to claim exclusive Thor Doomsday costume, and jump in-game now to experience the new Doomsday mode!",
+    "image": "/media/campaigns/images/8949a231-2b05-4178-bbc7-48cfa18ac739.png",
+    "url": "https://www.marvelrivals.com/twitchdrops/",
+    "account_link": "https://www.marvelrivals.com/twitchdrops/",
+    "twitch_campaign_id": "8949a231-2b05-4178-bbc7-48cfa18ac739"
   },
   {
     "game": "Marvel Rivals",
@@ -1232,6 +1292,21 @@
   {
     "game": "NARAKA: BLADEPOINT",
     "status": "live",
+    "campaign": "J cup 12.18",
+    "start": "2026-12-18T08:00:00Z",
+    "end": "2026-12-18T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch livestreams to claim your drops!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d316e867-b4fc-4ca7-8c23-628788a63f9a.png",
+    "url": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
+    "account_link": "https://www.narakathegame.com/news/guide/20230710/35647_1097721.html",
+    "twitch_campaign_id": "444d241a-833d-4ac2-97d7-f73de3ed4afb"
+  },
+  {
+    "game": "NARAKA: BLADEPOINT",
+    "status": "live",
     "campaign": "JS2 Weekly 12.14",
     "start": "2026-12-14T04:00:00Z",
     "end": "2026-12-21T03:59:59.999Z",
@@ -1412,17 +1487,17 @@
   {
     "game": "Path of Exile 2",
     "status": "live",
-    "campaign": "PoE 2 1.0 Drops Week 1",
-    "start": "2026-12-11T19:00:00Z",
-    "end": "2026-12-18T10:59:59.999Z",
+    "campaign": "PoE 2 1.0 Drops Week 2",
+    "start": "2026-12-18T11:00:00Z",
+    "end": "2026-12-26T10:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Celebrate the Full Release of Path of Exile 2 with us! Watch and Subscribe to your favourite creators to earn the Caged Hatching Back Attachment and Corruption Harvester Pet.",
-    "image": "/media/campaigns/images/8ceeb94f-d511-47b5-a62b-4ba3446f19ab.png",
+    "description": "Celebrate the Full Release of Path of Exile 2 with us! Watch and Subscribe to your favourite creators to earn the Bell Shrine Portal Effect and Corruption Harvester Pet.",
+    "image": "/media/campaigns/images/5fa30fe5-dcc7-4514-8747-637e0f403f01.png",
     "url": "https://www.pathofexile.com/twitchdrops",
     "account_link": "https://www.pathofexile.com/my-account/twitch",
-    "twitch_campaign_id": "8ceeb94f-d511-47b5-a62b-4ba3446f19ab"
+    "twitch_campaign_id": "5fa30fe5-dcc7-4514-8747-637e0f403f01"
   },
   {
     "game": "Petit Planet",
@@ -1950,6 +2025,21 @@
     "twitch_campaign_id": "b628888b-9887-46b8-b3b0-e4492cc09dce"
   },
   {
+    "game": "The First Descendant",
+    "status": "live",
+    "campaign": "TFD December Drops 2",
+    "start": "2026-12-18T05:00:00Z",
+    "end": "2026-12-31T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Don't just fight the Colossus. Be the Colossus🔥 The First Descendant's PvEvP battle \"Colosseum-A\" is live now! Tune in to the Twitch livestreams of our Colosseum-A Creator Challenge participants and earn exclusive Drops. Don't miss out on all the rewards waiting for you!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6e8b3995-236c-4c13-b286-3ddd0a4a70ba.png",
+    "url": "https://tfd.nexon.com/ko/drops/twitch",
+    "account_link": "https://tfd.nexon.com/ko/drops/twitch",
+    "twitch_campaign_id": "68b0671e-3af2-4c2d-a2a1-3bfc96cf4d76"
+  },
+  {
     "game": "The Merlies",
     "status": "live",
     "campaign": "Merlies",
@@ -2372,21 +2462,6 @@
   {
     "game": "World of Warships",
     "status": "live",
-    "campaign": "Update 15.11 Drop: Week 3",
-    "start": "2026-12-17T17:00:00Z",
-    "end": "2026-12-24T16:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for tens of millions of years before any forest existed on land. They've since outlasted several mass extinctions, including the one that wiped out the dinosaurs.",
-    "image": "/media/campaigns/images/21efbac9-a741-464f-8b68-f1722092d6d9.png",
-    "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-    "account_link": "https://wargaming.net/personal/",
-    "twitch_campaign_id": "21efbac9-a741-464f-8b68-f1722092d6d9"
-  },
-  {
-    "game": "World of Warships",
-    "status": "live",
     "campaign": "15.11 Xmas Livestream '26",
     "start": "2026-12-17T17:00:00Z",
     "end": "2026-12-18T19:14:59.999Z",
@@ -2398,6 +2473,21 @@
     "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
     "account_link": "https://wargaming.net/personal/",
     "twitch_campaign_id": "5e70caee-a824-4a17-b10f-ca49e43fecca"
+  },
+  {
+    "game": "World of Warships",
+    "status": "live",
+    "campaign": "Update 15.11 Drop: Week 3",
+    "start": "2026-12-17T17:00:00Z",
+    "end": "2026-12-24T16:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for tens of millions of years before any forest existed on land. They've since outlasted several mass extinctions, including the one that wiped out the dinosaurs.",
+    "image": "/media/campaigns/images/21efbac9-a741-464f-8b68-f1722092d6d9.png",
+    "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+    "account_link": "https://wargaming.net/personal/",
+    "twitch_campaign_id": "21efbac9-a741-464f-8b68-f1722092d6d9"
   },
   {
     "game": "World of Warships",
@@ -2430,21 +2520,6 @@
     "twitch_campaign_id": "01ea8f5f-9a33-4218-94cb-71169aeecf55"
   },
   {
-    "game": "Albion Online",
-    "status": "upcoming",
-    "campaign": "Dragonfire 16 - #5/7",
-    "start": "2026-12-18T10:00:00Z",
-    "end": "2026-12-19T09:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-    "image": "/media/campaigns/images/6b1aa4f0-f0c5-463c-8d81-8e5d4b92a506.png",
-    "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
-    "account_link": "",
-    "twitch_campaign_id": "6b1aa4f0-f0c5-463c-8d81-8e5d4b92a506"
-  },
-  {
     "game": "BitCraft Online",
     "status": "upcoming",
     "campaign": "Midwinter 2026",
@@ -2458,36 +2533,6 @@
     "url": "https://bitcraftonline.com/news/twitch-drops-18th-december-4th-january",
     "account_link": "",
     "twitch_campaign_id": "01203b87-3075-4e80-9561-c9281b3a9866"
-  },
-  {
-    "game": "Black Desert",
-    "status": "upcoming",
-    "campaign": "Agent Awakening (Dec. 18)",
-    "start": "2026-12-18T12:00:00Z",
-    "end": "2026-12-19T11:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "image": "/media/campaigns/images/bc595e40-335e-447c-b872-f330c5ca4b98.jpeg",
-    "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "account_link": "",
-    "twitch_campaign_id": "bc595e40-335e-447c-b872-f330c5ca4b98"
-  },
-  {
-    "game": "EA Sports College Football 27",
-    "status": "upcoming",
-    "campaign": "Permafrost Open Directory",
-    "start": "2026-12-18T05:00:00Z",
-    "end": "2026-12-22T04:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Celebrate Permafrost by watching your favorite creators play College Football 27 and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/c3de4aef-c0e0-4d02-934a-a3beb20c65ef.png",
-    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-    "account_link": "",
-    "twitch_campaign_id": "c3de4aef-c0e0-4d02-934a-a3beb20c65ef"
   },
   {
     "game": "Infestation: The New Z",
@@ -2507,17 +2552,17 @@
   {
     "game": "Madden NFL 27",
     "status": "upcoming",
-    "campaign": "Madden 27 ZC 12/18",
-    "start": "2026-12-18T05:00:00Z",
-    "end": "2026-12-19T04:59:59.999Z",
+    "campaign": "Madden 27 ZC 12/19",
+    "start": "2026-12-19T05:00:00Z",
+    "end": "2026-12-20T04:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/a428375d-8a16-40d9-a016-a84441579dbb.png",
+    "image": "/media/campaigns/images/3395bebc-7303-426a-9413-dd8ac0f72437.png",
     "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
     "account_link": "",
-    "twitch_campaign_id": "a428375d-8a16-40d9-a016-a84441579dbb"
+    "twitch_campaign_id": "3395bebc-7303-426a-9413-dd8ac0f72437"
   },
   {
     "game": "Marbles on Stream",
@@ -2550,21 +2595,6 @@
     "twitch_campaign_id": "9e1e4816-11a4-41c5-bc30-5f83005947f2"
   },
   {
-    "game": "Marvel Rivals",
-    "status": "upcoming",
-    "campaign": "Doomsday Thunderstorm",
-    "start": "2026-12-18T12:00:00Z",
-    "end": "2027-01-08T08:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch Marvel Rivals streams to claim exclusive Thor Doomsday costume, and jump in-game now to experience the new Doomsday mode!",
-    "image": "/media/campaigns/images/8949a231-2b05-4178-bbc7-48cfa18ac739.png",
-    "url": "https://www.marvelrivals.com/twitchdrops/",
-    "account_link": "",
-    "twitch_campaign_id": "8949a231-2b05-4178-bbc7-48cfa18ac739"
-  },
-  {
     "game": "Mir Korabley",
     "status": "upcoming",
     "campaign": "Обновление 26.12: Часть 3",
@@ -2578,21 +2608,6 @@
     "url": "https://krbli.ru/3RW8D27",
     "account_link": "",
     "twitch_campaign_id": "f7a7d3bd-09e8-4dfc-b204-40ef0fe0d482"
-  },
-  {
-    "game": "Path of Exile 2",
-    "status": "upcoming",
-    "campaign": "PoE 2 1.0 Drops Week 2",
-    "start": "2026-12-18T11:00:00Z",
-    "end": "2026-12-26T10:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Celebrate the Full Release of Path of Exile 2 with us! Watch and Subscribe to your favourite creators to earn the Bell Shrine Portal Effect and Corruption Harvester Pet.",
-    "image": "/media/campaigns/images/5fa30fe5-dcc7-4514-8747-637e0f403f01.png",
-    "url": "https://www.pathofexile.com/twitchdrops",
-    "account_link": "",
-    "twitch_campaign_id": "5fa30fe5-dcc7-4514-8747-637e0f403f01"
   },
   {
     "game": "Poco Loco",
