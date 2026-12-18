@@ -204,6 +204,21 @@
     "requirements": [],
     "rewards": [],
     "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+    "image": "/media/campaigns/images/bfc0c75f-9590-4a89-b5ca-4b7bfa9f6cd6.png",
+    "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+    "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+    "twitch_campaign_id": "bfc0c75f-9590-4a89-b5ca-4b7bfa9f6cd6"
+  },
+  {
+    "game": "Black Desert",
+    "status": "live",
+    "campaign": "[TW] Streaming Class",
+    "start": "2026-12-16T23:00:00Z",
+    "end": "2027-01-13T18:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "image": "/media/campaigns/images/183b72e7-9440-4fb8-8d8d-63c5c7febd0c.png",
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
@@ -223,21 +238,6 @@
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
     "twitch_campaign_id": "19099c86-d3e8-48bd-b142-4e6108aab4e7"
-  },
-  {
-    "game": "Black Desert",
-    "status": "live",
-    "campaign": "[TW] Streaming Class",
-    "start": "2026-12-16T23:00:00Z",
-    "end": "2027-01-13T18:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/bfc0c75f-9590-4a89-b5ca-4b7bfa9f6cd6.png",
-    "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "bfc0c75f-9590-4a89-b5ca-4b7bfa9f6cd6"
   },
   {
     "game": "Black Desert",
@@ -343,21 +343,6 @@
     "url": "https://littygames.net/drops",
     "account_link": "https://littygames.net/drops",
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
-  },
-  {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-17T20:30:00Z",
-    "end": "2026-12-17T23:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b2abcb6e-29d4-4e09-9c6a-4a890bf20369.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "32159ff3-896a-4c4a-b448-cc124927c1f8"
   },
   {
     "game": "Dead by Daylight",
@@ -553,6 +538,21 @@
     "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
     "account_link": "https://www.twitch.tv/",
     "twitch_campaign_id": "371b719b-9b5f-4ebc-aef0-fd7e813c0110"
+  },
+  {
+    "game": "Embervale.TV",
+    "status": "live",
+    "campaign": "Christmas Event 2026",
+    "start": "2026-12-17T22:31:39Z",
+    "end": "2027-01-02T20:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Christmas Event 2026",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d03cc2d1-f40b-4146-b966-01d027aed726.png",
+    "url": "https://embervale.tv/",
+    "account_link": "https://embervale.tv/",
+    "twitch_campaign_id": "818d0e72-073c-440a-800d-cfbde53680c5"
   },
   {
     "game": "Escape from Tarkov",
@@ -1260,6 +1260,21 @@
     "twitch_campaign_id": "8a62a272-9270-4f98-b8a5-b4c59d9e50bf"
   },
   {
+    "game": "Night Crew",
+    "status": "live",
+    "campaign": "Night Crew Drops",
+    "start": "2026-12-18T01:09:07Z",
+    "end": "2027-01-09T01:08:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "TWITCH EXCLUSIVE - Demonic skins for all characters!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3cd22a6d-88d5-4f32-8f71-b8d7287902a8.png",
+    "url": "https://nightcrew.upstart.games",
+    "account_link": "https://nightcrew.upstart.games",
+    "twitch_campaign_id": "5b509c10-0ca5-49bb-b898-52120bd9c490"
+  },
+  {
     "game": "Night Crows",
     "status": "live",
     "campaign": "NC DROPS ALL (26_DEC)",
@@ -1575,36 +1590,6 @@
     "twitch_campaign_id": "11e3929c-3865-4b29-8813-bb688552e006"
   },
   {
-    "game": "RuneScape",
-    "status": "live",
-    "campaign": "Return to RuneScape",
-    "start": "2026-12-02T11:00:00Z",
-    "end": "2026-12-17T23:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "This badge was awarded to viewers who watched an eligible RuneScape stream during the Return to Game campaign in December 2026, celebrating The Adventure Guide and Remastered Journey in RuneScape.",
-    "image": "/media/campaigns/images/54817d71-d142-49be-84aa-05ddd2663577.png",
-    "url": "https://www.twitch.tv/drops/campaigns",
-    "account_link": "https://www.twitch.tv",
-    "twitch_campaign_id": "54817d71-d142-49be-84aa-05ddd2663577"
-  },
-  {
-    "game": "RuneScape",
-    "status": "live",
-    "campaign": "Return to RuneScape",
-    "start": "2026-12-02T11:00:00Z",
-    "end": "2026-12-17T23:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "There's never been a better time to return to RuneScape! Rediscover Gielinor with a Remastered Journey, a new Adventure Guide and a whole world of adventures waiting for you.",
-    "image": "/media/campaigns/images/0dabe2d0-0e5b-4767-b744-e189ac6c2e12.png",
-    "url": "https://www.twitch.tv/drops/campaigns",
-    "account_link": "https://www.twitch.tv",
-    "twitch_campaign_id": "0dabe2d0-0e5b-4767-b744-e189ac6c2e12"
-  },
-  {
     "game": "RuneScape: Dragonwilds",
     "status": "live",
     "campaign": "Dragonwilds Luminance",
@@ -1738,21 +1723,6 @@
     "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
     "account_link": "https://sfgame.net/",
     "twitch_campaign_id": "e61dc7c2-fa97-4234-beea-33a0d60e6ad2"
-  },
-  {
-    "game": "Shakes and Fidget",
-    "status": "live",
-    "campaign": "S&F Droplets",
-    "start": "2026-12-11T15:00:00Z",
-    "end": "2026-12-17T22:58:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Droplets are additional drops to our main drop campaigns.",
-    "image": "/media/campaigns/images/3bc1ca60-9732-40bc-930d-fa7090f991f5.png",
-    "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
-    "account_link": "https://sfgame.net/",
-    "twitch_campaign_id": "3bc1ca60-9732-40bc-930d-fa7090f991f5"
   },
   {
     "game": "Shroud of the Avatar: Forsaken Virtues",
@@ -2013,16 +1983,16 @@
     "game": "The Quinfall",
     "status": "live",
     "campaign": "December Drops",
-    "start": "2026-12-17T00:00:00Z",
-    "end": "2026-12-17T23:59:59.999Z",
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-18T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/38d3d5d1-ca54-403a-bec8-cf1ee1a678fc.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/26b01ecb-3ecc-45cc-a231-da0a85fd9f32.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "5be1b1aa-8f24-45e5-bba8-8d8952bdd40f"
+    "twitch_campaign_id": "472a6093-a745-4737-bf74-6dc467be0ba3"
   },
   {
     "game": "Tom Clancy's The Division 2",
@@ -2282,6 +2252,21 @@
   {
     "game": "World of Tanks",
     "status": "live",
+    "campaign": "TalkTo_MeGoose Charity 26",
+    "start": "2026-12-17T22:00:00Z",
+    "end": "2026-12-18T21:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "TalkTo_MeGoose Charity 26",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/cdbc7104-596f-4f22-bec1-5637a3fd9944.png",
+    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
+    "account_link": "https://worldoftanks.eu//news/guides-reviews/twitch-drops-guide/",
+    "twitch_campaign_id": "7ff7ea2e-544b-4c54-b4e6-112bbb604c9a"
+  },
+  {
+    "game": "World of Tanks",
+    "status": "live",
     "campaign": "Festive Token Store #8",
     "start": "2026-12-16T16:00:00Z",
     "end": "2026-12-18T15:59:59.999Z",
@@ -2387,21 +2372,6 @@
   {
     "game": "World of Warships",
     "status": "live",
-    "campaign": "15.11 Xmas Livestream '26",
-    "start": "2026-12-17T17:00:00Z",
-    "end": "2026-12-18T19:14:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/921928f2-83c1-49b7-bc1a-9cfa8570aef0.png",
-    "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-    "account_link": "https://wargaming.net/personal/",
-    "twitch_campaign_id": "5e70caee-a824-4a17-b10f-ca49e43fecca"
-  },
-  {
-    "game": "World of Warships",
-    "status": "live",
     "campaign": "Update 15.11 Drop: Week 3",
     "start": "2026-12-17T17:00:00Z",
     "end": "2026-12-24T16:59:59.999Z",
@@ -2413,6 +2383,21 @@
     "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
     "account_link": "https://wargaming.net/personal/",
     "twitch_campaign_id": "21efbac9-a741-464f-8b68-f1722092d6d9"
+  },
+  {
+    "game": "World of Warships",
+    "status": "live",
+    "campaign": "15.11 Xmas Livestream '26",
+    "start": "2026-12-17T17:00:00Z",
+    "end": "2026-12-18T19:14:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/921928f2-83c1-49b7-bc1a-9cfa8570aef0.png",
+    "url": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+    "account_link": "https://wargaming.net/personal/",
+    "twitch_campaign_id": "5e70caee-a824-4a17-b10f-ca49e43fecca"
   },
   {
     "game": "World of Warships",
