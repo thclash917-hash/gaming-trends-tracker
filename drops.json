@@ -167,17 +167,17 @@
   {
     "game": "Black Desert",
     "status": "live",
-    "campaign": "Agent Awakening (Dec. 18)",
-    "start": "2026-12-18T12:00:00Z",
-    "end": "2026-12-19T11:59:59.999Z",
+    "campaign": "Agent Awakening (Dec. 19)",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "image": "/media/campaigns/images/bc595e40-335e-447c-b872-f330c5ca4b98.jpeg",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/261fceb8-b175-4095-9baf-446ffe04da86.jpeg",
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "bc595e40-335e-447c-b872-f330c5ca4b98"
+    "twitch_campaign_id": "06329ee4-760d-4d6a-8c35-3ea390883cf2"
   },
   {
     "game": "Black Desert",
@@ -403,21 +403,6 @@
     "url": "https://littygames.net/drops",
     "account_link": "https://littygames.net/drops",
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
-  },
-  {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-19T07:59:45Z",
-    "end": "2026-12-19T11:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fc9273a7-ec48-4788-af7c-599b3c443a1c.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "952305e6-d8ae-4005-a328-13f8435f9b94"
   },
   {
     "game": "Dead by Daylight",
@@ -648,16 +633,16 @@
     "game": "Eternal Return",
     "status": "live",
     "campaign": "ようこそルミア島へ",
-    "start": "2026-12-18T15:00:00Z",
-    "end": "2026-12-19T14:59:59.999Z",
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-20T14:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://twitch.playeternalreturn.com/",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/992619b6-ec73-4397-b688-5819d5c7fef3.png",
+    "image": "/media/campaigns/images/d86bed12-2e90-46cf-a2a2-2a6c4bb0e197.png",
     "url": "https://twitch.playeternalreturn.com/",
     "account_link": "https://twitch.playeternalreturn.com/",
-    "twitch_campaign_id": "eaa18e7f-a118-464f-be85-8030e7e097eb"
+    "twitch_campaign_id": "d86bed12-2e90-46cf-a2a2-2a6c4bb0e197"
   },
   {
     "game": "EVE Online",
@@ -1172,21 +1157,6 @@
   {
     "game": "Mir Korabley",
     "status": "live",
-    "campaign": "Обновление 26.12: Часть 3",
-    "start": "2026-12-18T15:00:00Z",
-    "end": "2026-12-25T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "• Смотрите прямые трансляции в категории Mir korabley и получайте боевые задачи прямо в игре. • Подробности на портале «Мир кораблей».",
-    "image": "/media/campaigns/images/f7a7d3bd-09e8-4dfc-b204-40ef0fe0d482.jpeg",
-    "url": "https://krbli.ru/3RW8D27",
-    "account_link": "https://lesta.ru/personal/?bind-external=twitch",
-    "twitch_campaign_id": "f7a7d3bd-09e8-4dfc-b204-40ef0fe0d482"
-  },
-  {
-    "game": "Mir Korabley",
-    "status": "live",
     "campaign": "Lestakorabli - 26.12 #3",
     "start": "2026-12-18T15:00:00Z",
     "end": "2026-12-25T14:59:59.999Z",
@@ -1198,6 +1168,21 @@
     "url": "https://krbli.ru/3RW8D27",
     "account_link": "https://lesta.ru/personal/?bind-external=twitch",
     "twitch_campaign_id": "cc8ddf27-0b68-4168-9533-9427ed8be4e2"
+  },
+  {
+    "game": "Mir Korabley",
+    "status": "live",
+    "campaign": "Обновление 26.12: Часть 3",
+    "start": "2026-12-18T15:00:00Z",
+    "end": "2026-12-25T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "• Смотрите прямые трансляции в категории Mir korabley и получайте боевые задачи прямо в игре. • Подробности на портале «Мир кораблей».",
+    "image": "/media/campaigns/images/f7a7d3bd-09e8-4dfc-b204-40ef0fe0d482.jpeg",
+    "url": "https://krbli.ru/3RW8D27",
+    "account_link": "https://lesta.ru/personal/?bind-external=twitch",
+    "twitch_campaign_id": "f7a7d3bd-09e8-4dfc-b204-40ef0fe0d482"
   },
   {
     "game": "Mir Tankov",
@@ -1228,6 +1213,21 @@
     "url": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
     "account_link": "https://mobiledungeon.com/",
     "twitch_campaign_id": "62d10aed-8dd9-42d5-9c03-9ff97157644d"
+  },
+  {
+    "game": "Modern Warships",
+    "status": "live",
+    "campaign": "GlobalMasters'26 Extra #3",
+    "start": "2026-12-19T00:00:00Z",
+    "end": "2026-12-19T23:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Thanks for showing up, Commanders. Extra Twitch Drops are unlocked, so tune in to the Global Masters 2026 Finals to earn them!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/71f2e061-57b9-435e-aff7-b44bd5bfa6a9.png",
+    "url": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
+    "account_link": "https://artstorm.com/cabinet/connect-twitch",
+    "twitch_campaign_id": "f886119a-b6e7-46ad-bb8e-75c2bdefe26d"
   },
   {
     "game": "Modern Warships",
@@ -1288,21 +1288,6 @@
     "url": "https://www.mortalonline2.com/new-twitch-drop-info-veterancy-and-raffle-boxes",
     "account_link": "https://www.mortalonline2.com/account/?pair_twitch",
     "twitch_campaign_id": "15182309-234b-4f78-9b33-de542aa2f8e1"
-  },
-  {
-    "game": "NARAKA: BLADEPOINT",
-    "status": "live",
-    "campaign": "J cup 12.19",
-    "start": "2026-12-19T08:00:00Z",
-    "end": "2026-12-19T15:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch livestreams to claim your drops!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/33f68153-55a0-44e0-9510-136836df9ecc.png",
-    "url": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
-    "account_link": "https://www.narakathegame.com/news/guide/20230710/35647_1097721.html",
-    "twitch_campaign_id": "11533364-106c-43b6-bc35-c3c4d2543228"
   },
   {
     "game": "NARAKA: BLADEPOINT",
@@ -1412,32 +1397,17 @@
   {
     "game": "Out of the Park Baseball 27",
     "status": "live",
-    "campaign": "DrDynastic 12/18/26",
-    "start": "2026-12-18T14:00:00Z",
-    "end": "2026-12-19T13:59:59.999Z",
+    "campaign": "Affiliate12/19/26",
+    "start": "2026-12-19T14:00:00Z",
+    "end": "2026-12-20T13:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
-    "image": "",
+    "image": "/media/campaigns/images/c48cc84b-c4a4-42e0-946e-c200382cc610.png",
     "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
     "account_link": "https://pt27.ootpdevelopments.com/twitch",
-    "twitch_campaign_id": "6db1be08-9ae9-47c8-bd5e-c951a1107d6a"
-  },
-  {
-    "game": "Out of the Park Baseball 27",
-    "status": "live",
-    "campaign": "Affiliate12/18/26",
-    "start": "2026-12-18T14:00:00Z",
-    "end": "2026-12-19T13:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
-    "image": "",
-    "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
-    "account_link": "https://pt27.ootpdevelopments.com/twitch",
-    "twitch_campaign_id": "6cfc9915-3b37-4304-a1c3-74111cbc0bd9"
+    "twitch_campaign_id": "c48cc84b-c4a4-42e0-946e-c200382cc610"
   },
   {
     "game": "Out of the Park Baseball 27",
@@ -2372,6 +2342,21 @@
   {
     "game": "World of Tanks",
     "status": "live",
+    "campaign": "Quickybaby Charity 2026",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-19T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Quickybaby Charity 26",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/67721a33-920e-4a5b-b2ee-28cf62784273.png",
+    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
+    "account_link": "https://worldoftanks.eu//news/guides-reviews/twitch-drops-guide/",
+    "twitch_campaign_id": "732e0bc1-caaf-48b6-882b-22bb8037327f"
+  },
+  {
+    "game": "World of Tanks",
+    "status": "live",
     "campaign": "Festive Token Store #9",
     "start": "2026-12-18T16:00:00Z",
     "end": "2026-12-21T15:59:59.999Z",
@@ -2428,21 +2413,6 @@
     "url": "https://help.twitch.tv/s/article/how-to-use-emotes",
     "account_link": "https://help.twitch.tv/s/article/how-to-use-emotes",
     "twitch_campaign_id": "2ada2729-a6da-4413-b286-5184fcbe6992"
-  },
-  {
-    "game": "World of Tanks Console",
-    "status": "live",
-    "campaign": "Happy Holidays!",
-    "start": "2026-12-18T15:00:00Z",
-    "end": "2026-12-19T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Celebrate the end of the year with us, Commanders! ",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/967790bf-0ef0-41e4-ab3c-f4728d20dd05.png",
-    "url": "https://modernarmor.worldoftanks.com/en/cms/notes/twitch-drops/",
-    "account_link": "https://modernarmor.worldoftanks.com/accounts/management/",
-    "twitch_campaign_id": "152acc3a-7d93-4c61-bd18-041828f50a5e"
   },
   {
     "game": "World of Tanks Console",
@@ -2535,19 +2505,34 @@
     "twitch_campaign_id": "01ea8f5f-9a33-4218-94cb-71169aeecf55"
   },
   {
+    "game": "Albion Online",
+    "status": "upcoming",
+    "campaign": "Dragonfire 16 - #7/7",
+    "start": "2026-12-20T10:00:00Z",
+    "end": "2026-12-21T09:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Earn exclusive rewards by watching Albion Online livestreams!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f96c8853-967d-48f8-84d3-effc7a8723fa.png",
+    "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
+    "account_link": "",
+    "twitch_campaign_id": "1e2b0869-ddf0-40ff-ad28-e9a157050bb9"
+  },
+  {
     "game": "Black Desert",
     "status": "upcoming",
-    "campaign": "Agent Awakening (Dec. 19)",
-    "start": "2026-12-19T12:00:00Z",
-    "end": "2026-12-20T11:59:59.999Z",
+    "campaign": "Agent Awakening (Dec. 20)",
+    "start": "2026-12-20T12:00:00Z",
+    "end": "2026-12-21T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/261fceb8-b175-4095-9baf-446ffe04da86.jpeg",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/4aa53d31-4896-497f-988a-3d46e3dde3d8.jpeg",
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
     "account_link": "",
-    "twitch_campaign_id": "06329ee4-760d-4d6a-8c35-3ea390883cf2"
+    "twitch_campaign_id": "58b80f92-c81b-4410-ba52-969d912d5484"
   },
   {
     "game": "Delta Force",
@@ -2563,6 +2548,36 @@
     "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
     "account_link": "",
     "twitch_campaign_id": "d5882c03-4ae5-42e9-a1b8-8e2afdb525f2"
+  },
+  {
+    "game": "Gray Zone Warfare",
+    "status": "upcoming",
+    "campaign": "Winter Drops - Stage 7",
+    "start": "2026-12-20T14:00:00Z",
+    "end": "2026-12-23T13:58:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch Gray Zone Warfare’s Operation: Jingle Shells event live on Twitch and earn exclusive Drops along the way. \n\nEven Lamang deserves a little Christmas cheer! From December 16, 2026, to January 5, 2027, we're bringing some festive fun to the island, and what better way to celebrate than by bringing the entire GZW community together?",
+    "image": "",
+    "url": "https://twitch.grayzonewarfare.com",
+    "account_link": "",
+    "twitch_campaign_id": "b40402a0-b6f3-46c4-95e5-02beeecbc400"
+  },
+  {
+    "game": "Hunt Club On Stream",
+    "status": "upcoming",
+    "campaign": "Christmas Drops 5",
+    "start": "2026-12-20T11:00:00Z",
+    "end": "2026-12-24T10:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Hunting & Fishing Drops",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/975ce6d0-d7b3-4a77-a0d1-2bc7a74f92dd.jpeg",
+    "url": "https://huntclubonstream.lovable.app/legal",
+    "account_link": "",
+    "twitch_campaign_id": "71b89985-8655-46d4-a46c-e006e5e9ce22"
   },
   {
     "game": "Madden NFL 27",
