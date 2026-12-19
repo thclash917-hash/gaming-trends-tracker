@@ -189,21 +189,6 @@
     "requirements": [],
     "rewards": [],
     "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
-    "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
-  },
-  {
-    "game": "Black Desert",
-    "status": "live",
-    "campaign": "[TW] Streaming Class",
-    "start": "2026-12-16T23:00:00Z",
-    "end": "2027-01-13T18:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "image": "/media/campaigns/images/933a0ac5-a9f1-4deb-bfeb-93cce4b315ff.png",
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
@@ -238,6 +223,21 @@
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
     "twitch_campaign_id": "bfc0c75f-9590-4a89-b5ca-4b7bfa9f6cd6"
+  },
+  {
+    "game": "Black Desert",
+    "status": "live",
+    "campaign": "[TW] Streaming Class",
+    "start": "2026-12-16T23:00:00Z",
+    "end": "2027-01-13T18:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
+    "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+    "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
   },
   {
     "game": "Black Desert",
@@ -405,6 +405,21 @@
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
   },
   {
+    "game": "Coryphaeus Championships",
+    "status": "live",
+    "campaign": "December Drops",
+    "start": "2026-12-19T20:00:00Z",
+    "end": "2026-12-19T23:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Coryphaeus Winter Drops",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/74deb349-275e-461e-acc6-dbf8bff90eb8.png",
+    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+    "twitch_campaign_id": "e41a836f-7c84-4b45-8c03-9d37efb5a78e"
+  },
+  {
     "game": "Dead by Daylight",
     "status": "live",
     "campaign": "DbD: Terrifier",
@@ -418,6 +433,21 @@
     "url": "https://account.bhvr.com/twitch/dbd",
     "account_link": "https://account.bhvr.com/twitch/dbd",
     "twitch_campaign_id": "55b465d9-9e42-4720-a626-6abc6977eb24"
+  },
+  {
+    "game": "Delta Force",
+    "status": "live",
+    "campaign": "Streamer Rumble Finals",
+    "start": "2026-12-19T19:00:00Z",
+    "end": "2026-12-20T07:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "NICKMERCS, summit1g, iiTzTimmy, cloakzy, HutchMF and Gingy are stepping up as captains in Delta Force Streamer Rumble. Watch them bid for teammates in a live player auction, build their dream squads and battle for up to $50,000 in cash prizes.  Six teams. Four rounds. One title. Will the captains spend big on their dream teammates, or save draft coins to get first pick of the tactical cards? Catch the live draft, then watch those cards turn the tide in the Finals.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/718e448c-634f-4773-befd-cd1570dc8535.png",
+    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "account_link": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "twitch_campaign_id": "91b392d8-b9fd-4767-9353-444f364dac96"
   },
   {
     "game": "Delta Force",
@@ -703,6 +733,21 @@
     "url": "https://ubi.li/ls84a",
     "account_link": "https://drops-register.ubi.com/",
     "twitch_campaign_id": "06643630-c2e3-4254-975c-e8982a348519"
+  },
+  {
+    "game": "Fortnite",
+    "status": "live",
+    "campaign": "Tfue Icon Series",
+    "start": "2026-12-19T17:00:00Z",
+    "end": "2026-12-30T04:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch Tfue's stream for 30 minutes to claim the Caught By Tfue Spray, for 45 minutes to claim the Winkfue Emoticon! ",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6f39fb55-608d-49d1-bacd-c5a917fdca8b.jpeg",
+    "url": "https://www.fortnite.com/twitch-drops",
+    "account_link": "https://www.fortnite.com/twitch-drops",
+    "twitch_campaign_id": "f201c809-85e6-4268-9351-c3ecc70bf144"
   },
   {
     "game": "Freestyle Football 2",
@@ -1217,21 +1262,6 @@
   {
     "game": "Modern Warships",
     "status": "live",
-    "campaign": "GlobalMasters'26 Extra #3",
-    "start": "2026-12-19T00:00:00Z",
-    "end": "2026-12-19T23:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Thanks for showing up, Commanders. Extra Twitch Drops are unlocked, so tune in to the Global Masters 2026 Finals to earn them!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/71f2e061-57b9-435e-aff7-b44bd5bfa6a9.png",
-    "url": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
-    "account_link": "https://artstorm.com/cabinet/connect-twitch",
-    "twitch_campaign_id": "f886119a-b6e7-46ad-bb8e-75c2bdefe26d"
-  },
-  {
-    "game": "Modern Warships",
-    "status": "live",
     "campaign": "GlobalMasters'26 Finals",
     "start": "2026-12-19T00:00:00Z",
     "end": "2026-12-20T23:29:59.999Z",
@@ -1243,6 +1273,21 @@
     "url": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
     "account_link": "https://artstorm.com/cabinet/connect-twitch",
     "twitch_campaign_id": "4886489a-adbe-4ff1-8d1f-31894a8cf31a"
+  },
+  {
+    "game": "Modern Warships",
+    "status": "live",
+    "campaign": "GlobalMasters'26 Extra #3",
+    "start": "2026-12-19T00:00:00Z",
+    "end": "2026-12-19T23:29:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Thanks for showing up, Commanders. Extra Twitch Drops are unlocked, so tune in to the Global Masters 2026 Finals to earn them!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/71f2e061-57b9-435e-aff7-b44bd5bfa6a9.png",
+    "url": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
+    "account_link": "https://artstorm.com/cabinet/connect-twitch",
+    "twitch_campaign_id": "f886119a-b6e7-46ad-bb8e-75c2bdefe26d"
   },
   {
     "game": "Modern Warships",
@@ -1577,47 +1622,47 @@
   {
     "game": "RavenQuest",
     "status": "live",
-    "campaign": "Emberveil Gifts: Day 4",
-    "start": "2026-12-18T17:00:00Z",
-    "end": "2026-12-19T16:59:59.999Z",
+    "campaign": "Emberveil Gifts: Day 5",
+    "start": "2026-12-19T17:00:00Z",
+    "end": "2026-12-20T16:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Celebrate the holidays with RavenQuest! Tune in to your favorite RavenQuest streamers, enjoy the festive spirit, and earn special Christmas gifts just by watching!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/015a5aa0-d29c-49ff-ad45-dada0fa9fa84.png",
+    "image": "/media/campaigns/images/8084edf4-c062-4c0b-945e-66b427d9489d.png",
     "url": "https://ravenquest.io/myaccount/twitch",
     "account_link": "https://ravenquest.io/myaccount/twitch",
-    "twitch_campaign_id": "297c2c2f-39d9-44ec-87a8-4659e44b7c34"
+    "twitch_campaign_id": "8084edf4-c062-4c0b-945e-66b427d9489d"
   },
   {
     "game": "Rise Online World",
     "status": "live",
-    "campaign": "Mobile Drop 253",
-    "start": "2026-12-18T17:59:00Z",
-    "end": "2026-12-19T17:56:59.999Z",
+    "campaign": "Mobile Drop 254",
+    "start": "2026-12-19T17:59:00Z",
+    "end": "2026-12-20T17:56:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5a128bf8-2143-4dd1-b7d9-2f8f1b6df616.png",
+    "image": "/media/campaigns/images/b75257f4-09d8-4009-a861-3bc97a4535c0.png",
     "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
     "account_link": "https://mobile.riseonlineworld.com/usercp?do=twitch",
-    "twitch_campaign_id": "2731ebe0-2a53-43dd-8995-71632657536b"
+    "twitch_campaign_id": "b75257f4-09d8-4009-a861-3bc97a4535c0"
   },
   {
     "game": "Rise Online World",
     "status": "live",
-    "campaign": "ROW Drop 682",
-    "start": "2026-12-18T17:59:00Z",
-    "end": "2026-12-19T17:56:59.999Z",
+    "campaign": "ROW Drop 683",
+    "start": "2026-12-19T17:59:00Z",
+    "end": "2026-12-20T17:56:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/265b8b8c-348e-4101-baf7-a9ea60eecc56.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a9587e8d-8e89-4c94-9531-53028bbbbf05.jpeg",
     "url": "https://www.riseonlineworld.com/usercp?do=twitch",
     "account_link": "https://www.riseonlineworld.com/usercp?do=twitch",
-    "twitch_campaign_id": "73f7fc99-0eca-4fb6-8626-b75aa640b9e5"
+    "twitch_campaign_id": "e8723b3e-db30-4547-be84-f67d5103b492"
   },
   {
     "game": "Rocket League",
@@ -1978,6 +2023,21 @@
     "url": "https://stonestorm.gg/twitch/connect",
     "account_link": "https://stonestorm.gg/twitch/connect",
     "twitch_campaign_id": "020d67f5-3d24-4b03-b8e8-e6aeeab54a88"
+  },
+  {
+    "game": "Stream Arena RPG",
+    "status": "live",
+    "campaign": "Gift Back Cosmetics",
+    "start": "2026-12-19T19:54:22Z",
+    "end": "2026-12-29T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Get involved in this Stream Arena RPG Twitch Drop! The Gift back cosmetics are only available via Twitch Drops.\n\nWarning: This was released earlier this year.\nIf you already own this drop, you will not be able to receive it twice.\n",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7b359e92-351e-4594-af02-f89e2a092a0e.png",
+    "url": "https://streamarenarpg.com/drops_info.html",
+    "account_link": "https://streamarenarpg.com/link_twitch.php",
+    "twitch_campaign_id": "649a07ba-94f4-4cc8-b2dd-79a38b02d9fd"
   },
   {
     "game": "Super Animal Royale",
@@ -2533,6 +2593,21 @@
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
     "account_link": "",
     "twitch_campaign_id": "58b80f92-c81b-4410-ba52-969d912d5484"
+  },
+  {
+    "game": "Chrono CCG",
+    "status": "upcoming",
+    "campaign": "Grand Prix Top Cut",
+    "start": "2026-12-20T16:00:00Z",
+    "end": "2026-12-20T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch the Chrono CCG Grand Prix Top Cut and earn up to 7 Escalation Packs and 100 Flux. 1 pack at each of hours 1, 2, and 3, 2 packs at hour 4, and 2 packs plus 100 Flux at hour 5.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/40bcb3f4-5091-499d-85b0-ca77de86879c.png",
+    "url": "https://playchrono.com/twitch",
+    "account_link": "",
+    "twitch_campaign_id": "edc53880-4497-4e0f-acf9-264d55fdda27"
   },
   {
     "game": "Delta Force",
