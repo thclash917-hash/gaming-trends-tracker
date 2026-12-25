@@ -345,6 +345,21 @@
     "twitch_campaign_id": "20889678-7396-420a-a100-b42dc438a18c"
   },
   {
+    "game": "Coin Pusher World",
+    "status": "live",
+    "campaign": "Olde Tyme Winter",
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-28T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Celebrate the magic of the holidays with Coin Pusher World's The Olde Tyme Winter Collection! From December 25–28, 2026, watch participating Coin Pusher World Twitch streams with Drops enabled to earn exclusive seasonal rewards. Watch 1 hour for 10,000 Tickets, 3 hours for Olde Tyme Father Christmas, 6 hours for Old Man Winter, 9 hours for Jack Frost, 12 hours for The Snow Queen, and 15 hours for The Spirit of Christmas. Collect all five beautifully crafted coins inspired by timeless winter folklore and Christmas magic. Watch, claim, collect and enjoy the enchantment of the season with Coin Pusher World!",
+    "image": "/media/campaigns/images/badcb142-f51b-488e-8d65-2afcab4c54c2.png",
+    "url": "https://coins.coinpusherworld.co.uk/drops/index.php",
+    "account_link": "https://coins.coinpusherworld.co.uk/drops/index.php",
+    "twitch_campaign_id": "badcb142-f51b-488e-8d65-2afcab4c54c2"
+  },
+  {
     "game": "Conqueror's Blade",
     "status": "live",
     "campaign": "Christmas Drops",
@@ -358,21 +373,6 @@
     "url": "https://www.conquerorsblade.com/en/twitch/myDrops/",
     "account_link": "https://www.conquerorsblade.com/en/twitch/twitchLink/",
     "twitch_campaign_id": "0ee8b8c8-3c60-4b2c-aa21-3635bd2ca803"
-  },
-  {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-24T20:00:00Z",
-    "end": "2026-12-24T23:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "/media/campaigns/images/3b4ef7bc-7df1-4cbf-8d53-4045fa3e5c2f.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "3b4ef7bc-7df1-4cbf-8d53-4045fa3e5c2f"
   },
   {
     "game": "Crossout Remastered",
@@ -433,6 +433,21 @@
     "url": "https://account.bhvr.com/twitch/dbd",
     "account_link": "https://account.bhvr.com/twitch/dbd",
     "twitch_campaign_id": "1a1d232c-5459-4fc7-95df-112928339a2e"
+  },
+  {
+    "game": "Delta Force",
+    "status": "live",
+    "campaign": "Cozy Winter Drops",
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-27T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Bundle up, Operators! Cozy Winter Drops are here. Tune in to Delta Force streams with Drops enabled on Twitch to earn in-game rewards. Link your Twitch and Delta Force accounts to get started!",
+    "image": "/media/campaigns/images/58ebfa9d-fdb2-4f69-8843-a325bad3da03.png",
+    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "account_link": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "twitch_campaign_id": "58ebfa9d-fdb2-4f69-8843-a325bad3da03"
   },
   {
     "game": "DK Online",
@@ -870,21 +885,6 @@
     "twitch_campaign_id": "3ca8d663-6227-45e2-8264-98bd3c9c7e0c"
   },
   {
-    "game": "Infinity Nikki",
-    "status": "live",
-    "campaign": "V3.0 Infinity Nikki",
-    "start": "2026-11-27T03:00:00Z",
-    "end": "2026-12-25T01:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch Infinity Nikki on Twitch and earn exclusive in-game rewards! Watch Time Rewards: ⏱️ Watch 15 mins – Diamond ×10 ⏱️ Watch 30 mins – Diamond ×20 ⏱️ Watch 45 mins – Bling ×20,000 ⏱️ Watch 1 hour – Thread of Purity ×100 ⏱️ Watch 1.5 hours – Shining Particle ×100 ⏱️ Watch 2 hours – Shiny Bubbles x100",
-    "image": "/media/campaigns/images/a67d3f57-02bd-4b1e-817a-fa917c9c8f90.png",
-    "url": "https://infinitynikki.infoldgames.com/proj/en/twitch-drops.html",
-    "account_link": "https://infinitynikki.infoldgames.com/proj/en/twitch-drops.html",
-    "twitch_campaign_id": "a67d3f57-02bd-4b1e-817a-fa917c9c8f90"
-  },
-  {
     "game": "Kakele Online - MMORPG",
     "status": "live",
     "campaign": "Kakele Online - Dez 2",
@@ -973,21 +973,6 @@
     "url": "https://event.igg.com/twitch/drops?code=lo_drops",
     "account_link": "https://event.igg.com/twitch/drops?code=lo_drops",
     "twitch_campaign_id": "66b0d683-7c84-4ed2-ae56-40a24e00abe0"
-  },
-  {
-    "game": "Madden NFL 27",
-    "status": "live",
-    "campaign": "Madden 27 ZC 12/24",
-    "start": "2026-12-24T05:00:00Z",
-    "end": "2026-12-25T04:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/dbd95fb6-9b9c-4221-b87a-f16fb13a66b9.png",
-    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-    "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-    "twitch_campaign_id": "dbd95fb6-9b9c-4221-b87a-f16fb13a66b9"
   },
   {
     "game": "Marathon",
@@ -1307,21 +1292,6 @@
   {
     "game": "Night Crows",
     "status": "live",
-    "campaign": "NC DROPS ALL (26_DEC)",
-    "start": "2026-12-08T09:00:00Z",
-    "end": "2026-12-29T14:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Black Wings of Freedom\n\nYour view becomes your reward, the Twitch Drops event is here, granting generous rewards just for watching streams on Twitch!\n\nJoin the epic saga of NIGHT CROWS showcased by SSS streamers and creators from around the world. Tune in and earn special rewards simply by watching.",
-    "image": "/media/campaigns/images/74483bcd-c6ed-4bd1-b86c-346f383c3c05.jpeg",
-    "url": "https://www.nightcrows.com/en/notice/notice/764748",
-    "account_link": "https://nightcrows.com/mypage/account",
-    "twitch_campaign_id": "74483bcd-c6ed-4bd1-b86c-346f383c3c05"
-  },
-  {
-    "game": "Night Crows",
-    "status": "live",
     "campaign": "NC DROPS_SSS (26_DEC)",
     "start": "2026-12-08T09:00:00Z",
     "end": "2026-12-29T14:59:59.999Z",
@@ -1333,6 +1303,21 @@
     "url": "https://www.nightcrows.com/en/notice/notice/764748",
     "account_link": "https://nightcrows.com/mypage/account",
     "twitch_campaign_id": "3a43bc10-9b19-4ff9-a210-667fe3bf29a7"
+  },
+  {
+    "game": "Night Crows",
+    "status": "live",
+    "campaign": "NC DROPS ALL (26_DEC)",
+    "start": "2026-12-08T09:00:00Z",
+    "end": "2026-12-29T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Black Wings of Freedom\n\nYour view becomes your reward, the Twitch Drops event is here, granting generous rewards just for watching streams on Twitch!\n\nJoin the epic saga of NIGHT CROWS showcased by SSS streamers and creators from around the world. Tune in and earn special rewards simply by watching.",
+    "image": "/media/campaigns/images/74483bcd-c6ed-4bd1-b86c-346f383c3c05.jpeg",
+    "url": "https://www.nightcrows.com/en/notice/notice/764748",
+    "account_link": "https://nightcrows.com/mypage/account",
+    "twitch_campaign_id": "74483bcd-c6ed-4bd1-b86c-346f383c3c05"
   },
   {
     "game": "Nioh 3",
@@ -1697,21 +1682,6 @@
   {
     "game": "Sea of Thieves",
     "status": "live",
-    "campaign": "Sea of Thieves Xmas 2026",
-    "start": "2026-12-11T10:00:00Z",
-    "end": "2026-12-30T09:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch any Sea of Thieves stream for 120 minutes to unlock the SoTSkull emote for a limited time.",
-    "image": "/media/campaigns/images/28a6a2d6-9103-44d3-bf63-073249476755.gif",
-    "url": "https://help.twitch.tv/s/article/how-to-use-emotes",
-    "account_link": "https://help.twitch.tv/s/article/how-to-use-emotes",
-    "twitch_campaign_id": "28a6a2d6-9103-44d3-bf63-073249476755"
-  },
-  {
-    "game": "Sea of Thieves",
-    "status": "live",
     "campaign": "Season 22 Launch Drops!",
     "start": "2026-12-11T10:00:00Z",
     "end": "2026-12-30T09:59:59.999Z",
@@ -1723,6 +1693,21 @@
     "url": "https://www.seaofthieves.com/twitch-drops",
     "account_link": "https://www.seaofthieves.com/twitch-drops",
     "twitch_campaign_id": "36aac427-202e-4045-bf6b-ce4e92dab027"
+  },
+  {
+    "game": "Sea of Thieves",
+    "status": "live",
+    "campaign": "Sea of Thieves Xmas 2026",
+    "start": "2026-12-11T10:00:00Z",
+    "end": "2026-12-30T09:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch any Sea of Thieves stream for 120 minutes to unlock the SoTSkull emote for a limited time.",
+    "image": "/media/campaigns/images/28a6a2d6-9103-44d3-bf63-073249476755.gif",
+    "url": "https://help.twitch.tv/s/article/how-to-use-emotes",
+    "account_link": "https://help.twitch.tv/s/article/how-to-use-emotes",
+    "twitch_campaign_id": "28a6a2d6-9103-44d3-bf63-073249476755"
   },
   {
     "game": "Sea of Thieves",
@@ -1768,21 +1753,6 @@
     "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
     "account_link": "https://sfgame.net/",
     "twitch_campaign_id": "0c8c3f04-981d-40f9-86c5-0052397e27c2"
-  },
-  {
-    "game": "Shakes and Fidget",
-    "status": "live",
-    "campaign": "S&F Droplets",
-    "start": "2026-12-18T15:00:00Z",
-    "end": "2026-12-24T22:58:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Droplets are additional drops to our main drop campaigns.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/aae8e46f-67f6-4aa0-9777-836910d99057.png",
-    "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
-    "account_link": "https://sfgame.net/",
-    "twitch_campaign_id": "fcbd61df-71a7-45de-aa74-0f4518cc05bc"
   },
   {
     "game": "Shroud of the Avatar: Forsaken Virtues",
@@ -2012,21 +1982,6 @@
   {
     "game": "THE FINALS",
     "status": "live",
-    "campaign": "THE FINALS x NVIDIA",
-    "start": "2026-12-24T21:00:00Z",
-    "end": "2026-12-24T23:00:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "NVIDIA loaded into the Arena and they brought gifts! Check out REFLEX 2 with Frame Warp alongside a cool charm for tuning-in!",
-    "image": "/media/campaigns/images/f2ef251d-dd6c-4b5d-bdab-92cef06069e3.png",
-    "url": "https://www.reachthefinals.com/twitch",
-    "account_link": "https://embark-games.embark.net/",
-    "twitch_campaign_id": "f2ef251d-dd6c-4b5d-bdab-92cef06069e3"
-  },
-  {
-    "game": "THE FINALS",
-    "status": "live",
     "campaign": "HOLIDAYS GIFTS '26",
     "start": "2026-12-10T10:30:00Z",
     "end": "2026-12-26T09:29:59.999Z",
@@ -2103,16 +2058,16 @@
     "game": "The Quinfall",
     "status": "live",
     "campaign": "December Drops",
-    "start": "2026-12-24T00:00:00Z",
-    "end": "2026-12-24T23:59:59.999Z",
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "/media/campaigns/images/a973a911-9a60-4093-959b-27cd38d253ce.png",
+    "image": "/media/campaigns/images/24f980a9-7bfb-4a6d-a56b-5e9a3be9f03c.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "a973a911-9a60-4093-959b-27cd38d253ce"
+    "twitch_campaign_id": "24f980a9-7bfb-4a6d-a56b-5e9a3be9f03c"
   },
   {
     "game": "Tom Clancy's The Division: Resurgence",
@@ -2447,21 +2402,6 @@
   {
     "game": "World of Tanks",
     "status": "live",
-    "campaign": "Sankt NikoMouz",
-    "start": "2026-12-21T16:00:00Z",
-    "end": "2026-12-28T15:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Sankt NikoMouz",
-    "image": "/media/campaigns/images/95332f25-828b-445c-a059-1b836c4d8103.png",
-    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
-    "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
-    "twitch_campaign_id": "95332f25-828b-445c-a059-1b836c4d8103"
-  },
-  {
-    "game": "World of Tanks",
-    "status": "live",
     "campaign": "SantaBaby",
     "start": "2026-12-21T16:00:00Z",
     "end": "2026-12-28T15:59:59.999Z",
@@ -2518,6 +2458,21 @@
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
     "twitch_campaign_id": "97ca5dda-c073-423f-b4ee-05521368fcc3"
+  },
+  {
+    "game": "World of Tanks",
+    "status": "live",
+    "campaign": "Sankt NikoMouz",
+    "start": "2026-12-21T16:00:00Z",
+    "end": "2026-12-28T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Sankt NikoMouz",
+    "image": "/media/campaigns/images/95332f25-828b-445c-a059-1b836c4d8103.png",
+    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
+    "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
+    "twitch_campaign_id": "95332f25-828b-445c-a059-1b836c4d8103"
   },
   {
     "game": "World of Tanks",
