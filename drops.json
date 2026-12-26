@@ -390,21 +390,6 @@
     "twitch_campaign_id": "0ee8b8c8-3c60-4b2c-aa21-3635bd2ca803"
   },
   {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-25T20:00:00Z",
-    "end": "2026-12-25T23:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "/media/campaigns/images/06c8c77b-58ce-4293-b9f9-fd84cc7d7a70.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "06c8c77b-58ce-4293-b9f9-fd84cc7d7a70"
-  },
-  {
     "game": "Crossout Remastered",
     "status": "live",
     "campaign": "XO Dev Stream",
@@ -2148,16 +2133,16 @@
     "game": "The Quinfall",
     "status": "live",
     "campaign": "December Drops",
-    "start": "2026-12-25T00:00:00Z",
-    "end": "2026-12-25T23:59:59.999Z",
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "/media/campaigns/images/24f980a9-7bfb-4a6d-a56b-5e9a3be9f03c.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/18fe5445-879a-480b-843a-7e58f2b07b09.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "24f980a9-7bfb-4a6d-a56b-5e9a3be9f03c"
+    "twitch_campaign_id": "5963f65e-5c69-4179-844d-7997386ea601"
   },
   {
     "game": "Tom Clancy's The Division: Resurgence",
