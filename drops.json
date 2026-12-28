@@ -47,32 +47,17 @@
   {
     "game": "Albion Online",
     "status": "live",
-    "campaign": "Dragonfire 17 - #7/7",
-    "start": "2026-12-27T10:00:00Z",
-    "end": "2026-12-28T09:29:59.999Z",
+    "campaign": "Dragonfire 18 - #1/7",
+    "start": "2026-12-28T10:00:00Z",
+    "end": "2026-12-29T09:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-    "image": "/media/campaigns/images/84f731e2-31c7-4adb-8242-6a65b8b43de6.png",
+    "image": "/media/campaigns/images/c431a5da-38d8-4d9d-a439-6edf4170ea13.png",
     "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
     "account_link": "https://albiononline.com/twitch",
-    "twitch_campaign_id": "84f731e2-31c7-4adb-8242-6a65b8b43de6"
-  },
-  {
-    "game": "Albion Online",
-    "status": "live",
-    "campaign": "AOCP Flamescale 10 - #7/7",
-    "start": "2026-12-27T10:00:00Z",
-    "end": "2026-12-28T09:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Earn exclusive rewards by watching officially partnered Albion Online livestreams!",
-    "image": "/media/campaigns/images/798a9a56-029a-417f-baef-15c61490eb59.png",
-    "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
-    "account_link": "https://albiononline.com/twitch",
-    "twitch_campaign_id": "798a9a56-029a-417f-baef-15c61490eb59"
+    "twitch_campaign_id": "c431a5da-38d8-4d9d-a439-6edf4170ea13"
   },
   {
     "game": "Aniimo",
@@ -152,32 +137,17 @@
   {
     "game": "Black Desert",
     "status": "live",
-    "campaign": "Agent Awakening (Dec. 27)",
-    "start": "2026-12-27T12:00:00Z",
-    "end": "2026-12-28T11:59:59.999Z",
+    "campaign": "Agent Awakening (Dec. 28)",
+    "start": "2026-12-28T12:00:00Z",
+    "end": "2026-12-29T11:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b7eb7116-334a-4b95-82ee-7438161aa272.jpeg",
+    "image": "/media/campaigns/images/f4d7a24f-a250-479b-9ea9-823e139cc8ef.jpeg",
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "56b16ec6-ed9b-4d5f-b9d1-a9d6b795f921"
-  },
-  {
-    "game": "Black Desert",
-    "status": "live",
-    "campaign": "[TW] Streaming Class",
-    "start": "2026-12-16T23:00:00Z",
-    "end": "2027-01-13T18:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
-    "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
+    "twitch_campaign_id": "f4d7a24f-a250-479b-9ea9-823e139cc8ef"
   },
   {
     "game": "Black Desert",
@@ -208,6 +178,21 @@
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
     "twitch_campaign_id": "183b72e7-9440-4fb8-8d8d-63c5c7febd0c"
+  },
+  {
+    "game": "Black Desert",
+    "status": "live",
+    "campaign": "[TW] Streaming Class",
+    "start": "2026-12-16T23:00:00Z",
+    "end": "2027-01-13T18:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
+    "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+    "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
   },
   {
     "game": "Black Desert",
@@ -343,6 +328,21 @@
     "url": "https://www.conquerorsblade.com/en/twitch/myDrops/",
     "account_link": "https://www.conquerorsblade.com/en/twitch/twitchLink/",
     "twitch_campaign_id": "0ee8b8c8-3c60-4b2c-aa21-3635bd2ca803"
+  },
+  {
+    "game": "Coryphaeus Championships",
+    "status": "live",
+    "campaign": "December Drops",
+    "start": "2026-12-28T12:00:00Z",
+    "end": "2026-12-28T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Coryphaeus Winter Drops",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/83e6c168-333e-4af9-a5a2-8c7197555003.png",
+    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+    "twitch_campaign_id": "dc144a7a-73f0-4265-ade3-55e9c781c5c8"
   },
   {
     "game": "Crossout Remastered",
@@ -482,21 +482,6 @@
   {
     "game": "Dungeons & Dragons",
     "status": "live",
-    "campaign": "D&D Red Dragon Badge",
-    "start": "2026-12-09T20:00:00Z",
-    "end": "2026-12-31T07:58:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch 30 minutes of Dungeon Masters on /dnd in the Dungeons & Dragons category to unlock the D&D Red Dragon chat badge!",
-    "image": "/media/campaigns/images/1433590a-3ea2-480c-95ed-92e0e5ac6c96.png",
-    "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
-    "account_link": "https://www.twitch.tv/",
-    "twitch_campaign_id": "1433590a-3ea2-480c-95ed-92e0e5ac6c96"
-  },
-  {
-    "game": "Dungeons & Dragons",
-    "status": "live",
     "campaign": "D&D Mimic Badge",
     "start": "2026-12-09T20:00:00Z",
     "end": "2026-12-31T07:58:59.999Z",
@@ -508,6 +493,21 @@
     "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
     "account_link": "https://www.twitch.tv/",
     "twitch_campaign_id": "8b2b4162-b57c-4f53-a3d4-6797dc0a378a"
+  },
+  {
+    "game": "Dungeons & Dragons",
+    "status": "live",
+    "campaign": "D&D Red Dragon Badge",
+    "start": "2026-12-09T20:00:00Z",
+    "end": "2026-12-31T07:58:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Watch 30 minutes of Dungeon Masters on /dnd in the Dungeons & Dragons category to unlock the D&D Red Dragon chat badge!",
+    "image": "/media/campaigns/images/1433590a-3ea2-480c-95ed-92e0e5ac6c96.png",
+    "url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
+    "account_link": "https://www.twitch.tv/",
+    "twitch_campaign_id": "1433590a-3ea2-480c-95ed-92e0e5ac6c96"
   },
   {
     "game": "EA Sports College Football 27",
@@ -572,17 +572,32 @@
   {
     "game": "Escape from Tarkov",
     "status": "live",
-    "campaign": "Winter Drops 26/27 day 1",
-    "start": "2026-12-27T15:00:00Z",
-    "end": "2026-12-28T14:59:59.999Z",
+    "campaign": "Winter Drops 26/27 day 2",
+    "start": "2026-12-28T15:00:00Z",
+    "end": "2026-12-29T14:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "The Winter Twitch Drops campaign returns to Escape from Tarkov! From December 27 to January 5, watch streams in the Escape from Tarkov category to earn in-game rewards. Starting January 5, the New Year marathon will continue in the Escape from Tarkov: Arena category until January 10.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fa815505-29f2-4396-bfdc-d55fe9ff20fa.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/735907fd-1e8a-4c8b-8bcf-2a759e75b69b.png",
     "url": "https://www.escapefromtarkov.com/support/knowledge/516",
     "account_link": "https://www.escapefromtarkov.com/profile",
-    "twitch_campaign_id": "e043d8af-d220-4067-86ce-7cece42d4c9b"
+    "twitch_campaign_id": "811e2f6d-13a4-46e2-8a9f-2d65b4cbdfe4"
+  },
+  {
+    "game": "Escape from Tarkov",
+    "status": "live",
+    "campaign": "Winter Drops 26/27 day 2",
+    "start": "2026-12-28T15:00:00Z",
+    "end": "2026-12-29T14:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "The Winter Twitch Drops campaign returns to Escape from Tarkov! From December 27 to January 5, watch streams in the Escape from Tarkov category to earn in-game rewards. Starting January 5, the New Year marathon will continue in the Escape from Tarkov: Arena category until January 10.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5e1bda34-6e99-4dd3-a40f-191f8859dd8c.png",
+    "url": "https://www.escapefromtarkov.com/support/knowledge/516",
+    "account_link": "https://www.escapefromtarkov.com/profile",
+    "twitch_campaign_id": "a062ab51-c94f-4c7f-86df-5fa48c9d6ba8"
   },
   {
     "game": "Escape from Tarkov",
@@ -617,17 +632,17 @@
   {
     "game": "EVE Online",
     "status": "live",
-    "campaign": "Winter Nexus Drop 5",
-    "start": "2026-12-24T11:00:00Z",
-    "end": "2026-12-28T10:59:59.999Z",
+    "campaign": "Winter Nexus Drop 6",
+    "start": "2026-12-28T11:00:00Z",
+    "end": "2027-01-01T10:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Winter Nexus is exactly when you'd expect Sansha's Nation to show up with a Succubus Glacial SKIN.",
-    "image": "/media/campaigns/images/3b2a11c8-6278-4803-9de0-32711c931fc3.jpeg",
+    "description": "Halcyon Dawn SKINs will keep coming back - next up the Dominix Navy Issue!",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/064e9033-6a62-44ec-b94b-7115d72b954b.jpeg",
     "url": "https://www.eveonline.com/twitch",
     "account_link": "https://www.eveonline.com/twitch",
-    "twitch_campaign_id": "3b2a11c8-6278-4803-9de0-32711c931fc3"
+    "twitch_campaign_id": "f65e811a-4f1d-43c5-a2ec-289d9d2ebc29"
   },
   {
     "game": "Fallout 76",
@@ -958,21 +973,6 @@
     "url": "https://www.bungie.net/7/en/News/Article/marathon_symbiosis_launch_blog",
     "account_link": "https://www.bungie.net/7/en/User/Account/AccountLinking",
     "twitch_campaign_id": "abd6d3bb-55a6-4277-8216-481a5529a7d7"
-  },
-  {
-    "game": "Marble Racing Manager",
-    "status": "live",
-    "campaign": "MRM Xmas Drop",
-    "start": "2026-12-24T12:00:00Z",
-    "end": "2026-12-28T11:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Race, build, and climb the leaderboards in Marble Manager — the interactive marble racing game where your Twitch community races alongside you in real time! During this campaign, watching eligible Marble Manager streams earns you Resource Cache crates loaded with base-building materials: Bronze Bars, Silver Bars, Repair Tools, and a shot at Gold Bars or the coveted Crystal Skull. Watch more streams to stack more caches, then link your Twitch account at marblemanager.fun to claim everything automatically. Whether you're a seasoned racer managing your track economy or a newcomer looking to build your first base, these drops give you a head start. Tune in, earn your cache, and join the race today!",
-    "image": "/media/campaigns/images/56e8e339-45ba-433d-b96e-6c780358e6a2.png",
-    "url": "https://marblemanager.fun/drops",
-    "account_link": "https://marblemanager.fun/drops",
-    "twitch_campaign_id": "56e8e339-45ba-433d-b96e-6c780358e6a2"
   },
   {
     "game": "Marbles on Stream",
@@ -1307,9 +1307,24 @@
   {
     "game": "Out of the Park Baseball 27",
     "status": "live",
-    "campaign": "Affiliate12/27/26",
-    "start": "2026-12-27T14:00:00Z",
-    "end": "2026-12-28T13:59:59.999Z",
+    "campaign": "Affiliate12/28/26",
+    "start": "2026-12-28T14:00:00Z",
+    "end": "2026-12-29T13:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
+    "image": "/media/campaigns/images/2e287a2b-6263-4ec5-9836-f64636d562b0.png",
+    "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
+    "account_link": "https://pt27.ootpdevelopments.com/twitch",
+    "twitch_campaign_id": "2e287a2b-6263-4ec5-9836-f64636d562b0"
+  },
+  {
+    "game": "Out of the Park Baseball 27",
+    "status": "live",
+    "campaign": "Laptophound 34",
+    "start": "2026-12-28T14:00:00Z",
+    "end": "2027-01-04T13:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
@@ -1317,7 +1332,7 @@
     "image": "",
     "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
     "account_link": "https://pt27.ootpdevelopments.com/twitch",
-    "twitch_campaign_id": "d0b792bf-928b-427a-a7af-4a2edc756da4"
+    "twitch_campaign_id": "208348a2-1e75-4917-9b25-7eeee6ddd304"
   },
   {
     "game": "Out of the Park Baseball 27",
@@ -1333,21 +1348,6 @@
     "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
     "account_link": "https://pt27.ootpdevelopments.com/twitch",
     "twitch_campaign_id": "192bf24b-0817-4de1-9794-1211e575cd0a"
-  },
-  {
-    "game": "Out of the Park Baseball 27",
-    "status": "live",
-    "campaign": "Laptophound 33",
-    "start": "2026-12-21T14:00:00Z",
-    "end": "2026-12-28T13:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
-    "image": "/media/campaigns/images/acb10f13-7b15-41a1-a4f6-5048f29cd3b4.png",
-    "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
-    "account_link": "https://pt27.ootpdevelopments.com/twitch",
-    "twitch_campaign_id": "acb10f13-7b15-41a1-a4f6-5048f29cd3b4"
   },
   {
     "game": "Overwatch",
@@ -1530,21 +1530,6 @@
     "twitch_campaign_id": "c5669e54-7bc8-45e6-9b78-6a019173e939"
   },
   {
-    "game": "Rush Royale",
-    "status": "live",
-    "campaign": "Unwrap Your Drops!",
-    "start": "2026-12-21T14:00:00Z",
-    "end": "2026-12-28T13:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch your favorite Rush Royale streamers and get in-game rewards",
-    "image": "/media/campaigns/images/6f20a8f3-7a01-47ad-8829-c3f3e8de3caf.png",
-    "url": "https://rushroyale.my.games/en/twitch-drops",
-    "account_link": "https://rushroyale.my.games/en/twitch-drops",
-    "twitch_campaign_id": "6f20a8f3-7a01-47ad-8829-c3f3e8de3caf"
-  },
-  {
     "game": "Rust",
     "status": "live",
     "campaign": "Rustmas 2026",
@@ -1577,6 +1562,21 @@
   {
     "game": "Sea of Thieves",
     "status": "live",
+    "campaign": "Support a Streamer 2026",
+    "start": "2026-12-11T10:00:00Z",
+    "end": "2026-12-30T09:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Starting Friday 11th December and running until Wednesday 30th December, Sea of Thieves is partnering with Twitch for Support A Streamer!  \n\nViewers who purchase or gift two qualifying subscriptions will receive the Wreath of Winter Gloves, while those who purchase or gift three qualifying subscriptions will also receive the Wreath of Winter Jacket. \n\nKeep an eye on the Sea of Thieves social channels for more details and news on other Festival of Giving events!  Want to take part? Don't forget to link your Twitch and Sea of Thieves accounts by following the steps here: https://www.seaofthieves.com/twitch-drops",
+    "image": "/media/campaigns/images/8fe0896b-8dde-4fc6-a32d-721a0df4c17c.png",
+    "url": "https://www.seaofthieves.com/twitch-drops",
+    "account_link": "https://www.seaofthieves.com/twitch-drops",
+    "twitch_campaign_id": "8fe0896b-8dde-4fc6-a32d-721a0df4c17c"
+  },
+  {
+    "game": "Sea of Thieves",
+    "status": "live",
     "campaign": "Season 22 Launch Drops!",
     "start": "2026-12-11T10:00:00Z",
     "end": "2026-12-30T09:59:59.999Z",
@@ -1592,17 +1592,17 @@
   {
     "game": "Sea of Thieves",
     "status": "live",
-    "campaign": "Support a Streamer 2026",
+    "campaign": "Sea of Thieves Xmas 2026",
     "start": "2026-12-11T10:00:00Z",
     "end": "2026-12-30T09:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Starting Friday 11th December and running until Wednesday 30th December, Sea of Thieves is partnering with Twitch for Support A Streamer!  \n\nViewers who purchase or gift two qualifying subscriptions will receive the Wreath of Winter Gloves, while those who purchase or gift three qualifying subscriptions will also receive the Wreath of Winter Jacket. \n\nKeep an eye on the Sea of Thieves social channels for more details and news on other Festival of Giving events!  Want to take part? Don't forget to link your Twitch and Sea of Thieves accounts by following the steps here: https://www.seaofthieves.com/twitch-drops",
-    "image": "/media/campaigns/images/8fe0896b-8dde-4fc6-a32d-721a0df4c17c.png",
-    "url": "https://www.seaofthieves.com/twitch-drops",
-    "account_link": "https://www.seaofthieves.com/twitch-drops",
-    "twitch_campaign_id": "8fe0896b-8dde-4fc6-a32d-721a0df4c17c"
+    "description": "Watch any Sea of Thieves stream for 120 minutes to unlock the SoTSkull emote for a limited time.",
+    "image": "/media/campaigns/images/28a6a2d6-9103-44d3-bf63-073249476755.gif",
+    "url": "https://help.twitch.tv/s/article/how-to-use-emotes",
+    "account_link": "https://help.twitch.tv/s/article/how-to-use-emotes",
+    "twitch_campaign_id": "28a6a2d6-9103-44d3-bf63-073249476755"
   },
   {
     "game": "Sea of Thieves",
@@ -1620,19 +1620,19 @@
     "twitch_campaign_id": "3533ba33-8ffc-401e-9887-1189ee6ebbfe"
   },
   {
-    "game": "Sea of Thieves",
+    "game": "Shakes and Fidget",
     "status": "live",
-    "campaign": "Sea of Thieves Xmas 2026",
-    "start": "2026-12-11T10:00:00Z",
-    "end": "2026-12-30T09:59:59.999Z",
+    "campaign": "S&F Drops 1/3",
+    "start": "2026-12-28T15:00:00Z",
+    "end": "2027-01-03T22:58:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Watch any Sea of Thieves stream for 120 minutes to unlock the SoTSkull emote for a limited time.",
-    "image": "/media/campaigns/images/28a6a2d6-9103-44d3-bf63-073249476755.gif",
-    "url": "https://help.twitch.tv/s/article/how-to-use-emotes",
-    "account_link": "https://help.twitch.tv/s/article/how-to-use-emotes",
-    "twitch_campaign_id": "28a6a2d6-9103-44d3-bf63-073249476755"
+    "description": "Watch the official Shakes & Fidget stream on Twitch to obtain unique Drops.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/49905379-a011-4d4a-8f57-fe26dda14b83.png",
+    "url": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
+    "account_link": "https://sfgame.net/",
+    "twitch_campaign_id": "ab164346-ee9c-4bd6-b25f-560de87221bb"
   },
   {
     "game": "Shakes and Fidget",
@@ -1965,21 +1965,6 @@
     "twitch_campaign_id": "de9627c3-61a1-459d-831a-3e025e8ef611"
   },
   {
-    "game": "Tom Clancy's The Division: Resurgence",
-    "status": "live",
-    "campaign": "TDR December update",
-    "start": "2026-12-01T10:00:00Z",
-    "end": "2026-12-28T09:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "December update",
-    "image": "/media/campaigns/images/81832932-b560-4727-9fb3-5526f44c3815.png",
-    "url": "https://www.ubisoft.com/help/article/000065532",
-    "account_link": "https://drops-register.ubi.com/",
-    "twitch_campaign_id": "81832932-b560-4727-9fb3-5526f44c3815"
-  },
-  {
     "game": "Two Point Museum",
     "status": "live",
     "campaign": "Museum Stocking Fillers",
@@ -2192,32 +2177,32 @@
   {
     "game": "World of Tanks",
     "status": "live",
-    "campaign": "Sir.Dezmas",
+    "campaign": "Marťa Claus",
     "start": "2026-12-21T16:00:00Z",
     "end": "2026-12-28T15:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Sir.Dezmas",
-    "image": "/media/campaigns/images/97ca5dda-c073-423f-b4ee-05521368fcc3.png",
+    "description": "Marťa Claus",
+    "image": "/media/campaigns/images/40506d95-f749-40be-95dd-2e27379b6232.png",
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
-    "twitch_campaign_id": "97ca5dda-c073-423f-b4ee-05521368fcc3"
+    "twitch_campaign_id": "40506d95-f749-40be-95dd-2e27379b6232"
   },
   {
     "game": "World of Tanks",
     "status": "live",
-    "campaign": "Sankt NikoMouz",
+    "campaign": "TalkToMerryMoose",
     "start": "2026-12-21T16:00:00Z",
     "end": "2026-12-28T15:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Sankt NikoMouz",
-    "image": "/media/campaigns/images/95332f25-828b-445c-a059-1b836c4d8103.png",
+    "description": "TalkToMerryMoose",
+    "image": "/media/campaigns/images/5b87f57b-7557-40b6-b9ab-f49951d6d036.png",
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
-    "twitch_campaign_id": "95332f25-828b-445c-a059-1b836c4d8103"
+    "twitch_campaign_id": "5b87f57b-7557-40b6-b9ab-f49951d6d036"
   },
   {
     "game": "World of Tanks",
@@ -2233,21 +2218,6 @@
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
     "twitch_campaign_id": "ebb36aff-a175-4a84-9308-364b83e4be45"
-  },
-  {
-    "game": "World of Tanks",
-    "status": "live",
-    "campaign": "Nuttcracker Orzy",
-    "start": "2026-12-21T16:00:00Z",
-    "end": "2026-12-28T15:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Nuttcracker Orzy",
-    "image": "/media/campaigns/images/d32eecdb-c7de-49b2-911b-d6d760079ddf.png",
-    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
-    "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
-    "twitch_campaign_id": "d32eecdb-c7de-49b2-911b-d6d760079ddf"
   },
   {
     "game": "World of Tanks",
@@ -2282,17 +2252,32 @@
   {
     "game": "World of Tanks",
     "status": "live",
-    "campaign": "TalkToMerryMoose",
+    "campaign": "Nuttcracker Orzy",
     "start": "2026-12-21T16:00:00Z",
     "end": "2026-12-28T15:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "TalkToMerryMoose",
-    "image": "/media/campaigns/images/5b87f57b-7557-40b6-b9ab-f49951d6d036.png",
+    "description": "Nuttcracker Orzy",
+    "image": "/media/campaigns/images/d32eecdb-c7de-49b2-911b-d6d760079ddf.png",
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
-    "twitch_campaign_id": "5b87f57b-7557-40b6-b9ab-f49951d6d036"
+    "twitch_campaign_id": "d32eecdb-c7de-49b2-911b-d6d760079ddf"
+  },
+  {
+    "game": "World of Tanks",
+    "status": "live",
+    "campaign": "Sir.Dezmas",
+    "start": "2026-12-21T16:00:00Z",
+    "end": "2026-12-28T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Sir.Dezmas",
+    "image": "/media/campaigns/images/97ca5dda-c073-423f-b4ee-05521368fcc3.png",
+    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
+    "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
+    "twitch_campaign_id": "97ca5dda-c073-423f-b4ee-05521368fcc3"
   },
   {
     "game": "World of Tanks",
@@ -2308,21 +2293,6 @@
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
     "twitch_campaign_id": "57aef488-8cb9-486d-ac4d-b0c2e9ff5f74"
-  },
-  {
-    "game": "World of Tanks",
-    "status": "live",
-    "campaign": "Marťa Claus",
-    "start": "2026-12-21T16:00:00Z",
-    "end": "2026-12-28T15:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Marťa Claus",
-    "image": "/media/campaigns/images/40506d95-f749-40be-95dd-2e27379b6232.png",
-    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
-    "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
-    "twitch_campaign_id": "40506d95-f749-40be-95dd-2e27379b6232"
   },
   {
     "game": "World of Tanks",
@@ -2368,6 +2338,21 @@
     "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
     "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
     "twitch_campaign_id": "8e3acb6b-3619-4b0b-b9dc-0a3d56d2da4b"
+  },
+  {
+    "game": "World of Tanks",
+    "status": "live",
+    "campaign": "Sankt NikoMouz",
+    "start": "2026-12-21T16:00:00Z",
+    "end": "2026-12-28T15:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Sankt NikoMouz",
+    "image": "/media/campaigns/images/95332f25-828b-445c-a059-1b836c4d8103.png",
+    "url": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
+    "account_link": "https://worldoftanks.eu/content/guide/twitch-drops/",
+    "twitch_campaign_id": "95332f25-828b-445c-a059-1b836c4d8103"
   },
   {
     "game": "World of Tanks",
@@ -2492,32 +2477,17 @@
   {
     "game": "Albion Online",
     "status": "upcoming",
-    "campaign": "Dragonfire 18 - #1/7",
-    "start": "2026-12-28T10:00:00Z",
-    "end": "2026-12-29T09:29:59.999Z",
+    "campaign": "Dragonfire 18 - #2/7",
+    "start": "2026-12-29T10:00:00Z",
+    "end": "2026-12-30T09:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-    "image": "/media/campaigns/images/c431a5da-38d8-4d9d-a439-6edf4170ea13.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/8d6a0d58-6589-4bf1-a16c-b8f07788cff3.png",
     "url": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
     "account_link": "",
-    "twitch_campaign_id": "c431a5da-38d8-4d9d-a439-6edf4170ea13"
-  },
-  {
-    "game": "Black Desert",
-    "status": "upcoming",
-    "campaign": "Agent Awakening (Dec. 28)",
-    "start": "2026-12-28T12:00:00Z",
-    "end": "2026-12-29T11:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "image": "/media/campaigns/images/f4d7a24f-a250-479b-9ea9-823e139cc8ef.jpeg",
-    "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=10966",
-    "account_link": "",
-    "twitch_campaign_id": "f4d7a24f-a250-479b-9ea9-823e139cc8ef"
+    "twitch_campaign_id": "534141d8-285b-429b-a18d-9ef8a52c5a69"
   },
   {
     "game": "Eternal Return",
@@ -2533,6 +2503,21 @@
     "url": "https://twitch.playeternalreturn.com/",
     "account_link": "",
     "twitch_campaign_id": "6d39875b-6b3c-4f6c-be49-91d0e63f5ec0"
+  },
+  {
+    "game": "Madden NFL 27",
+    "status": "upcoming",
+    "campaign": "Madden 27 ZC 12/29",
+    "start": "2026-12-29T05:00:00Z",
+    "end": "2026-12-30T04:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/31b64e29-449f-4c1d-89f9-383900e54682.png",
+    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+    "account_link": "",
+    "twitch_campaign_id": "4eea4191-84db-4b63-a8cd-024fd5067111"
   },
   {
     "game": "MARVEL Strike Force",
