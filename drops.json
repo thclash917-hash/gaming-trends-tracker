@@ -144,10 +144,10 @@
     "requirements": [],
     "rewards": [],
     "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/19099c86-d3e8-48bd-b142-4e6108aab4e7.png",
+    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "19099c86-d3e8-48bd-b142-4e6108aab4e7"
+    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
   },
   {
     "game": "Black Desert",
@@ -159,10 +159,10 @@
     "requirements": [],
     "rewards": [],
     "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
+    "image": "/media/campaigns/images/19099c86-d3e8-48bd-b142-4e6108aab4e7.png",
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
+    "twitch_campaign_id": "19099c86-d3e8-48bd-b142-4e6108aab4e7"
   },
   {
     "game": "Black Desert",
@@ -283,21 +283,6 @@
     "url": "https://www.conquerorsblade.com/en/twitch/twitchLink/",
     "account_link": "https://www.conquerorsblade.com/en/twitch/twitchLink/",
     "twitch_campaign_id": "00fe49d6-5fe9-43ac-887a-8781193f0dc3"
-  },
-  {
-    "game": "Coryphaeus Championships",
-    "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-30T22:00:00Z",
-    "end": "2026-12-31T00:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Coryphaeus Winter Drops",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1af42654-f95d-4494-bc92-1ea9f20203b7.png",
-    "url": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-    "account_link": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-    "twitch_campaign_id": "2343154b-ff91-4717-8336-a4af2debe628"
   },
   {
     "game": "Crystal of Atlan",
@@ -489,10 +474,10 @@
     "requirements": [],
     "rewards": [],
     "description": "The Winter Twitch Drops campaign returns to Escape from Tarkov! From December 27 to January 5, watch streams in the Escape from Tarkov category to earn in-game rewards. Starting January 5, the New Year marathon will continue in the Escape from Tarkov: Arena category until January 10.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/53ace3c0-5848-4932-84f3-c0c682379ab1.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7c66da48-f8a8-462d-9ed1-1558706f2ba1.png",
     "url": "https://www.escapefromtarkov.com/support/knowledge/516",
     "account_link": "https://www.escapefromtarkov.com/profile",
-    "twitch_campaign_id": "01d5980b-ef26-499b-bbed-1cc8df48b0f5"
+    "twitch_campaign_id": "c998ed6a-f524-44fb-bfef-3c3cac851e12"
   },
   {
     "game": "Escape from Tarkov",
@@ -504,10 +489,10 @@
     "requirements": [],
     "rewards": [],
     "description": "The Winter Twitch Drops campaign returns to Escape from Tarkov! From December 27 to January 5, watch streams in the Escape from Tarkov category to earn in-game rewards. Starting January 5, the New Year marathon will continue in the Escape from Tarkov: Arena category until January 10.",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7c66da48-f8a8-462d-9ed1-1558706f2ba1.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/53ace3c0-5848-4932-84f3-c0c682379ab1.png",
     "url": "https://www.escapefromtarkov.com/support/knowledge/516",
     "account_link": "https://www.escapefromtarkov.com/profile",
-    "twitch_campaign_id": "c998ed6a-f524-44fb-bfef-3c3cac851e12"
+    "twitch_campaign_id": "01d5980b-ef26-499b-bbed-1cc8df48b0f5"
   },
   {
     "game": "Escape from Tarkov",
@@ -737,17 +722,17 @@
   {
     "game": "Madden NFL 27",
     "status": "live",
-    "campaign": "Madden 27 ZC 12/30",
-    "start": "2026-12-30T05:00:00Z",
-    "end": "2026-12-31T04:59:59.999Z",
+    "campaign": "Madden 27 ZC 12/31",
+    "start": "2026-12-31T05:00:00Z",
+    "end": "2027-01-01T04:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/97594a59-a3df-45c0-be54-73f9c098ee8c.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0839718a-d181-4b18-9764-7ef425bae26d.png",
     "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
     "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-    "twitch_campaign_id": "97594a59-a3df-45c0-be54-73f9c098ee8c"
+    "twitch_campaign_id": "5a93d33c-6e68-4b1e-866b-ac55d306e63e"
   },
   {
     "game": "Marathon",
@@ -958,21 +943,6 @@
     "url": "https://artstorm.com/news/weekly-supply-drops-on-twitch",
     "account_link": "https://artstorm.com/cabinet/connect-twitch",
     "twitch_campaign_id": "b9e0f6c7-e26b-4a1f-b3b0-43839f39c674"
-  },
-  {
-    "game": "Modern Warships",
-    "status": "live",
-    "campaign": "Zero-G Frost Event",
-    "start": "2026-12-10T12:04:00Z",
-    "end": "2026-12-30T23:29:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Commanders, from December 10 to 31, watch selected Modern Warships streams on Twitch and earn rewards during the Zero-G Frost event.",
-    "image": "/media/campaigns/images/01458b6a-4de6-49f8-99b7-2cca96578dfb.png",
-    "url": "https://artstorm.com/en-US/news/twitch-drops-zerog-frost",
-    "account_link": "https://artstorm.com/cabinet/connect-twitch",
-    "twitch_campaign_id": "01458b6a-4de6-49f8-99b7-2cca96578dfb"
   },
   {
     "game": "Mortal Online 2",
@@ -1622,32 +1592,17 @@
   {
     "game": "The Quinfall",
     "status": "live",
-    "campaign": "December Drops",
-    "start": "2026-12-30T00:00:00Z",
-    "end": "2026-12-30T23:59:59.999Z",
+    "campaign": "New Year Drops",
+    "start": "2026-12-31T00:00:00Z",
+    "end": "2026-12-31T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c5c9217a-d062-4e96-a259-fe31c9445efe.png",
+    "image": "/media/campaigns/images/bdc29ec4-9ec4-40f5-b160-c5eeaf1346c1.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "f88a2227-b12e-411a-b1de-853729ec203f"
-  },
-  {
-    "game": "UFL",
-    "status": "live",
-    "campaign": "Dec #4",
-    "start": "2026-12-24T09:00:00Z",
-    "end": "2026-12-30T23:58:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Watch any channel with drops enabled on Twitch in the UFL category and get cool rewards!",
-    "image": "/media/campaigns/images/42ebcbb3-e5fd-40f2-94be-eb3b949ad0cb.png",
-    "url": "https://portal.uflgame.com/twitch/drops",
-    "account_link": "https://portal.uflgame.com/twitch",
-    "twitch_campaign_id": "42ebcbb3-e5fd-40f2-94be-eb3b949ad0cb"
+    "twitch_campaign_id": "bdc29ec4-9ec4-40f5-b160-c5eeaf1346c1"
   },
   {
     "game": "Umamusume: Pretty Derby",
@@ -1860,6 +1815,21 @@
     "twitch_campaign_id": "04bbe9b6-d145-4929-b769-cc7e6de86a3c"
   },
   {
+    "game": "Delta Force",
+    "status": "upcoming",
+    "campaign": "Welcome To 2027",
+    "start": "2027-01-01T00:00:00Z",
+    "end": "2027-01-03T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Happy New Year, Operators! Kick off 2027 with Twitch Drops. Link your Twitch and Delta Force accounts, then watch Delta Force streams with Drops enabled to earn rewards!",
+    "image": "/media/campaigns/images/a823a056-5841-44ab-bffb-4d0d8ad09503.png",
+    "url": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+    "account_link": "",
+    "twitch_campaign_id": "a823a056-5841-44ab-bffb-4d0d8ad09503"
+  },
+  {
     "game": "Eternal Return",
     "status": "upcoming",
     "campaign": "ER X DMRV Drops",
@@ -1890,19 +1860,19 @@
     "twitch_campaign_id": "83201f6c-4432-4acd-b3cb-df76b4b4f1c1"
   },
   {
-    "game": "Madden NFL 27",
+    "game": "Kakele Online - MMORPG",
     "status": "upcoming",
-    "campaign": "Madden 27 ZC 12/31",
-    "start": "2026-12-31T05:00:00Z",
-    "end": "2027-01-01T04:59:59.999Z",
+    "campaign": "Kakele Online - Jan 01",
+    "start": "2027-01-01T00:00:00Z",
+    "end": "2027-01-15T23:29:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
-    "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0839718a-d181-4b18-9764-7ef425bae26d.png",
-    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+    "description": "🎮 Announcing Kakele Online's Epic Twitch Drops!  Embark on a unique journey in Kakele's realm. Dive into mystical lands, conquer quests, and enjoy our exciting Twitch Drops for enhanced gaming. Unlock rewards, including teleports, herbs, potions, and materials.  🕒 Timed Rewards: Enjoy cities Teleports, Ultra potions, Gold Refiner Kits and collect Dog Cards and Trophies.  💰 Prosperity Path: Gain Copper, Tin, Silver, Iron, Gold, Life Herbs, Mana Herbs for success. Accumulate Reputation Coins.  🎈 Grand Finale: End with an exclusive Twitch Drop and Bacon Extravaganza surprise! Link accounts, watch streams, and claim rewards for an unforgettable RPG experience.  🌟 How to Join:  Link Accounts: Connect your account and Twitch in the game app. Watch Streams: Tune in during to your favorite Kakele streamer. Claim Rewards: Receive Twitch Drop notifications claim in the game app.  Influencers: To enable drops on your stream, email us!  Don't miss the chance to enrich your journey with Twitch Drops!",
+    "image": "",
+    "url": "https://www.kakele.io/?utm_source=drops",
     "account_link": "",
-    "twitch_campaign_id": "5a93d33c-6e68-4b1e-866b-ac55d306e63e"
+    "twitch_campaign_id": "9e1079e0-a296-4755-ac07-a01ce39cc86e"
   },
   {
     "game": "Marbles on Stream",
