@@ -144,10 +144,10 @@
     "requirements": [],
     "rewards": [],
     "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/183b72e7-9440-4fb8-8d8d-63c5c7febd0c.png",
+    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "183b72e7-9440-4fb8-8d8d-63c5c7febd0c"
+    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
   },
   {
     "game": "Black Desert",
@@ -159,10 +159,10 @@
     "requirements": [],
     "rewards": [],
     "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
-    "image": "/media/campaigns/images/3d57c125-7a09-4820-b8c4-9956edcb759f.png",
+    "image": "/media/campaigns/images/183b72e7-9440-4fb8-8d8d-63c5c7febd0c.png",
     "url": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
     "account_link": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
-    "twitch_campaign_id": "3d57c125-7a09-4820-b8c4-9956edcb759f"
+    "twitch_campaign_id": "183b72e7-9440-4fb8-8d8d-63c5c7febd0c"
   },
   {
     "game": "Black Desert",
@@ -268,6 +268,21 @@
     "url": "https://playcaliber.com/ru/news/1407/twitch-drops-kampaniia-novogodnii-arsenal/",
     "account_link": "https://playcaliber.com/ru/",
     "twitch_campaign_id": "53309778-5b67-408a-a038-22829ce6b972"
+  },
+  {
+    "game": "Captain's Call",
+    "status": "live",
+    "campaign": "Season 1 Right Meow",
+    "start": "2027-01-02T01:58:51Z",
+    "end": "2027-01-15T23:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "<3",
+    "image": "/media/campaigns/images/d8347588-f1cd-4b4b-b4eb-a1021a37863f.png",
+    "url": "https://cc42.net",
+    "account_link": "https://cc42.net",
+    "twitch_campaign_id": "d8347588-f1cd-4b4b-b4eb-a1021a37863f"
   },
   {
     "game": "Conqueror's Blade",
@@ -386,7 +401,7 @@
     "description": "Celebrate Permafrost by watching your favorite creators play College Football 27 and earn drops to power up your ultimate team! ",
     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fbaf4e65-393e-4ff6-bbf9-a47f8c1c09c5.png",
     "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-    "account_link": "",
+    "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
     "twitch_campaign_id": "fbba60f9-e189-411f-b889-2ebdee1b874c"
   },
   {
@@ -476,7 +491,7 @@
     "description": "https://twitch.playeternalreturn.com/",
     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/8c01dcd1-5419-4480-9cc4-e37dda801bd8.png",
     "url": "https://twitch.playeternalreturn.com/",
-    "account_link": "",
+    "account_link": "https://twitch.playeternalreturn.com/",
     "twitch_campaign_id": "d2e6eae0-220c-4449-9b13-fee6220abf17"
   },
   {
@@ -675,21 +690,6 @@
     "twitch_campaign_id": "16e64cd2-9105-4702-9731-adedf7b2d418"
   },
   {
-    "game": "Madden NFL 27",
-    "status": "live",
-    "campaign": "Madden 27 ZC 1/1",
-    "start": "2027-01-01T05:00:00Z",
-    "end": "2027-01-02T04:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-    "image": "/media/campaigns/images/16fbb083-db7d-4aeb-9477-53eb6ad0982a.png",
-    "url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-    "account_link": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-    "twitch_campaign_id": "16fbb083-db7d-4aeb-9477-53eb6ad0982a"
-  },
-  {
     "game": "Marathon",
     "status": "live",
     "campaign": "Marathon Symbiosis Week 4",
@@ -716,7 +716,7 @@
     "description": "Marbles on Stream is the most welcoming stream interactive experience where a streamer can run the game and welcome anyone in their chat to participate with \"!play\". That's it!\n\nJoin in the races for a chance of some exclusive prizes with the New Jackpot System!  If you need assistance please join our discord. Discord.gg/pixelbypixelstudios ",
     "image": "/media/campaigns/images/13109f02-d8bd-486b-9fa4-c5555bad9f5a.png",
     "url": "https://pixelbypixel.studio/twitch-drops/",
-    "account_link": "",
+    "account_link": "https://pixelbypixel.studio/twitch-drops/connect",
     "twitch_campaign_id": "13109f02-d8bd-486b-9fa4-c5555bad9f5a"
   },
   {
@@ -731,7 +731,7 @@
     "description": "Is your Twitch account connected to your Kabam ID?  Make sure you do that right away before claiming any rewards!  We'll see you..   In.. The...  Battlerealm!",
     "image": "",
     "url": "https://kid.kabam.com/v1/kid/account/login",
-    "account_link": "",
+    "account_link": "https://kid.kabam.com/v1/kid/account/login",
     "twitch_campaign_id": "b95b3a38-481c-49d1-a88e-761ee4ac662c"
   },
   {
@@ -947,21 +947,6 @@
   {
     "game": "Out of the Park Baseball 27",
     "status": "live",
-    "campaign": "Official 1/1/27",
-    "start": "2027-01-01T14:00:00Z",
-    "end": "2027-01-02T13:59:59.999Z",
-    "watch_time": "",
-    "requirements": [],
-    "rewards": [],
-    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
-    "image": "/media/campaigns/images/71833822-c26d-44d4-97ad-dbe926e9def2.png",
-    "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
-    "account_link": "https://pt27.ootpdevelopments.com/twitch",
-    "twitch_campaign_id": "71833822-c26d-44d4-97ad-dbe926e9def2"
-  },
-  {
-    "game": "Out of the Park Baseball 27",
-    "status": "live",
     "campaign": "Affiliate 1/1/27",
     "start": "2027-01-01T14:00:00Z",
     "end": "2027-01-02T13:59:59.999Z",
@@ -973,6 +958,21 @@
     "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
     "account_link": "https://pt27.ootpdevelopments.com/twitch",
     "twitch_campaign_id": "f5fac028-5ffc-463c-a9d1-4b36a234aef4"
+  },
+  {
+    "game": "Out of the Park Baseball 27",
+    "status": "live",
+    "campaign": "Official 1/1/27",
+    "start": "2027-01-01T14:00:00Z",
+    "end": "2027-01-02T13:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
+    "image": "/media/campaigns/images/71833822-c26d-44d4-97ad-dbe926e9def2.png",
+    "url": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
+    "account_link": "https://pt27.ootpdevelopments.com/twitch",
+    "twitch_campaign_id": "71833822-c26d-44d4-97ad-dbe926e9def2"
   },
   {
     "game": "Out of the Park Baseball 27",
@@ -1108,6 +1108,36 @@
     "url": "https://ravenquest.io/myaccount/twitch",
     "account_link": "https://ravenquest.io/myaccount/twitch",
     "twitch_campaign_id": "147018af-6f36-488b-bf0b-e619edb6cbb0"
+  },
+  {
+    "game": "Rise Online World",
+    "status": "live",
+    "campaign": "Mobile Drop 267",
+    "start": "2027-01-01T17:59:00Z",
+    "end": "2027-01-02T17:56:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+    "image": "/media/campaigns/images/0d1e5834-7756-467e-97e5-d54086fde7cd.png",
+    "url": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+    "account_link": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+    "twitch_campaign_id": "0d1e5834-7756-467e-97e5-d54086fde7cd"
+  },
+  {
+    "game": "Rise Online World",
+    "status": "live",
+    "campaign": "ROW Drop 696",
+    "start": "2027-01-01T17:59:00Z",
+    "end": "2027-01-02T17:56:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/93f39582-5cba-4812-bd9a-deeb81f609c9.png",
+    "url": "https://www.riseonlineworld.com/usercp?do=twitch",
+    "account_link": "https://www.riseonlineworld.com/usercp?do=twitch",
+    "twitch_campaign_id": "a41a01f3-2d41-4628-bb7a-c767f8754b10"
   },
   {
     "game": "Rust",
@@ -1412,17 +1442,17 @@
   {
     "game": "The Quinfall",
     "status": "live",
-    "campaign": "New Year Drops",
-    "start": "2027-01-01T00:00:00Z",
-    "end": "2027-01-01T23:59:59.999Z",
+    "campaign": "January Drops",
+    "start": "2027-01-02T00:00:00Z",
+    "end": "2027-01-02T23:59:59.999Z",
     "watch_time": "",
     "requirements": [],
     "rewards": [],
     "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/08958f18-0378-422c-ac18-e839d07691b7.png",
+    "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/105cdcfa-279d-400a-8d8e-f8267fe66071.png",
     "url": "https://www.quinfall.com/twitch-drops",
     "account_link": "https://www.quinfall.com/twitch-drops",
-    "twitch_campaign_id": "5c1b7f9c-6959-4dbf-a4c1-fac2f7b66280"
+    "twitch_campaign_id": "9221baf8-b413-4b73-8f2c-82e4223fb3a1"
   },
   {
     "game": "UFL",
@@ -1541,7 +1571,7 @@
     "description": "Watch any World of Tanks stream for 15 minutes to unlock the WoTSteve emote for a limited time.",
     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/666f9cca-92f1-45d5-8c84-f1bb78972db1.png",
     "url": "https://help.twitch.tv/s/article/how-to-use-emotes",
-    "account_link": "",
+    "account_link": "https://help.twitch.tv/s/article/how-to-use-emotes",
     "twitch_campaign_id": "d479c07f-5fa0-4238-980c-9ca07a8c1dba"
   },
   {
@@ -1678,5 +1708,20 @@
     "url": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=5878",
     "account_link": "",
     "twitch_campaign_id": "694f1e1b-2284-4528-852e-43d1c184bda1"
+  },
+  {
+    "game": "Eternal Return",
+    "status": "upcoming",
+    "campaign": "ER X DMRV Drops",
+    "start": "2027-01-02T20:00:00Z",
+    "end": "2027-01-03T19:59:59.999Z",
+    "watch_time": "",
+    "requirements": [],
+    "rewards": [],
+    "description": "https://twitch.playeternalreturn.com/",
+    "image": "/media/campaigns/images/f6bf5350-d2e6-4443-8cea-1010c8f428e9.png",
+    "url": "https://twitch.playeternalreturn.com/",
+    "account_link": "",
+    "twitch_campaign_id": "f6bf5350-d2e6-4443-8cea-1010c8f428e9"
   }
 ]
